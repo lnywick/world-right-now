@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28T16:15:14.250216+00:00",
+  "updatedAt": "2026-11-29T16:21:31.370009+00:00",
   "videos": {
     "war": {
-      "id": "nfTmYWjYXIY",
-      "title": "Sudan’s Displacement Crisis Outpaces Ukraine and Gaza #shorts",
-      "channel": "The Rant Network",
-      "publishedAt": "2026-11-25T07:01:32Z",
-      "durationSeconds": 56,
+      "id": "CK4m7n_vyHA",
+      "title": "300,000 Flee Yemen's New War: The Iran War's Hidden Front #shorts",
+      "channel": "Aura Briefing",
+      "publishedAt": "2026-11-02T14:12:55Z",
+      "durationSeconds": 58,
       "shortsHint": true,
       "verticalVerified": false
     },
@@ -20,30 +20,30 @@
       "verticalVerified": false
     },
     "protests": {
-      "id": "Bd6n4fqlBV0",
-      "title": "Clashes in Tirana as protesters demand Albanian PM Rama resign #Shorts",
-      "channel": "TheGangNewsOfficial",
-      "publishedAt": "2026-11-28T12:48:33Z",
-      "durationSeconds": 41,
+      "id": "ApP9VMl2Mtc",
+      "title": "Activists enter third day of hunger strike outside Anthropic's San Francisco HQ over #Shorts",
+      "channel": "AI Wire Daily",
+      "publishedAt": "2026-11-28T12:18:10Z",
+      "durationSeconds": 31,
       "shortsHint": true,
       "verticalVerified": false
     },
     "climate": {
-      "id": "6eDDPLVZ3VU",
-      "title": "Climate Crisis: Earth's Final Warning? 🌍🔥 | WORLD FOCUS #Shorts #worldfocus #국제뉴스 #글로벌이슈",
-      "channel": "WORLD FOCUS",
-      "publishedAt": "2026-11-12T23:45:11Z",
-      "durationSeconds": 43,
+      "id": "LQ4ktXeQVqQ",
+      "title": "#watch | Thanksgiving Storm Batters US East Coast, Flooding Disrupts Holiday Travel #shorts",
+      "channel": "NewsX Live",
+      "publishedAt": "2026-11-28T08:44:30Z",
+      "durationSeconds": 25,
       "shortsHint": true,
       "verticalVerified": false
     },
     "migration": {
-      "id": "Q_QBXciHKOk",
-      "title": "300,000 Refugees Flee Kosovo as Albania Struggles to Cope #shorts",
-      "channel": "The Enli Hamzai Podcast",
-      "publishedAt": "2026-11-09T20:31:07Z",
-      "durationSeconds": 179,
-      "shortsHint": true,
+      "id": "vSLiEJ0dNkU",
+      "title": "Yemen's Displacement Crisis Is Growing by the Day",
+      "channel": "NRC - Norwegian Refugee Council",
+      "publishedAt": "2026-11-26T21:07:55Z",
+      "durationSeconds": 63,
+      "shortsHint": false,
       "verticalVerified": false
     },
     "wealth": {
@@ -58,6 +58,15 @@
   },
   "alternatives": {
     "war": [
+      {
+        "id": "nfTmYWjYXIY",
+        "title": "Sudan’s Displacement Crisis Outpaces Ukraine and Gaza #shorts",
+        "channel": "The Rant Network",
+        "publishedAt": "2026-11-25T07:01:32Z",
+        "durationSeconds": 56,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
       {
         "id": "1o1Z5BzkBUA",
         "title": "Russia's New Jet Drone Spotted in UKRAINE! #Shorts",
@@ -91,15 +100,6 @@
         "channel": "Modern Conflicts",
         "publishedAt": "2026-11-27T20:04:44Z",
         "durationSeconds": 53,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "61yO8ywJ3Fc",
-        "title": "Poland & UK: CAMM-MR Missile Deal Unveiled #Shorts",
-        "channel": "Modern Conflicts",
-        "publishedAt": "2026-11-24T16:52:34Z",
-        "durationSeconds": 51,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -153,141 +153,141 @@
     ],
     "protests": [
       {
-        "id": "kcrpwqh2zN4",
-        "title": "Lawyers Protest in Karachi Against Creation of New Provinces @zerosaydigital #shorts",
-        "channel": "Zero Say Digital",
-        "publishedAt": "2026-11-25T11:23:57Z",
-        "durationSeconds": 11,
+        "id": "8Ppnr6oNK2g",
+        "title": "Activists Hunger Strike Over Recursive AI Self-Improvement",
+        "channel": "The Golem Fury",
+        "publishedAt": "2026-11-27T20:30:26Z",
+        "durationSeconds": 32,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "Rqsb56VTU5k",
-        "title": "More than 100,000 rally across France in new Yellow Vest | | | mindset",
-        "channel": "Rewire Your Life Daily",
-        "publishedAt": "2026-11-14T20:27:04Z",
-        "durationSeconds": 64,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "eMNAUpW544I",
-        "title": "Cebu City Police defends action during violent clash with protesters #shorts | Unang Balita",
-        "channel": "GMA News",
-        "publishedAt": "2026-11-17T03:35:16Z",
-        "durationSeconds": 54,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "hFMutnyl8k0",
-        "title": "ASEAN Summit Protest Arrests: What Are Police’s Legal Limits? #Shorts #aseansummit",
-        "channel": "The Hey Attorney Podcast",
-        "publishedAt": "2026-11-18T09:30:57Z",
-        "durationSeconds": 113,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "IJ9H6SsICHw",
-        "title": "Protesters Clash With Police at Rally Against Government Cuts in Brussels",
-        "channel": "NDTV",
-        "publishedAt": "2026-11-24T07:00:12Z",
-        "durationSeconds": 40,
+        "id": "oAe5i-sFLPU",
+        "title": "Water Cannon Fired at Young Protesters Outside Meta's Office",
+        "channel": "Maya Decodes – Today’s News",
+        "publishedAt": "2026-11-28T23:30:30Z",
+        "durationSeconds": 69,
         "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "OUziQ25y5yg",
+        "title": "大型项目审批压到一年，素里为何反对？",
+        "channel": "BurnabyHouse",
+        "publishedAt": "2026-11-13T23:41:25Z",
+        "durationSeconds": 55,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "-uChzIAVRg8",
+        "title": "Hunger Strike At AI HQ: The Tech War Just Escalated!",
+        "channel": "RespawnReport",
+        "publishedAt": "2026-11-27T14:03:15Z",
+        "durationSeconds": 33,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "yxhOKOTpsho",
+        "title": "Why Is Europe Protesting? Country by Country #shorts",
+        "channel": "The Next Century",
+        "publishedAt": "2026-11-08T21:42:59Z",
+        "durationSeconds": 99,
+        "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "climate": [
       {
-        "id": "0q4ZrRi_wnM",
-        "title": "5 Ways Climate Change Is Making Hurricanes More Dangerous#shorts #climatechange #trendingnow #usnews",
-        "channel": "Trending Now daily",
-        "publishedAt": "2026-11-25T21:00:21Z",
+        "id": "BxePkd3ZOqk",
+        "title": "Record High Tides Flood Streets Across Coastal NJ as Thanksgiving Storm Batters East Coast #shorts",
+        "channel": "New York Post",
+        "publishedAt": "2026-11-28T05:00:22Z",
+        "durationSeconds": 25,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "PVk0uf00SQU",
+        "title": "🌪️ Major Storm Hits the U.S. | Heavy Rain, Flooding & Strong Winds 🇺🇸",
+        "channel": "US Pulse Daily",
+        "publishedAt": "2026-11-27T16:09:27Z",
+        "durationSeconds": 23,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "IciLhRlfLIk",
+        "title": "Nearly a Million Lose Power as a Thanksgiving Storm Floods the Coast #shorts",
+        "channel": "Nested News",
+        "publishedAt": "2026-11-27T01:59:52Z",
         "durationSeconds": 51,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "nDFNEQIYFUQ",
-        "title": "Florida & California Hit By Extreme King Tide Flooding Today #shorts #viral",
-        "channel": "Apex BioSystems",
-        "publishedAt": "2026-11-25T15:20:15Z",
+        "id": "fR4y8lL2jr4",
+        "title": "SEE IT: Powerful Thanksgiving storm FLOODS NJ street #shorts",
+        "channel": "Fox News",
+        "publishedAt": "2026-11-28T15:00:33Z",
+        "durationSeconds": 25,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "FE1PIsPzZdM",
+        "title": "Thanksgiving Storm vs Superstorm Sandy: Which Flooded Higher? #shorts",
+        "channel": "Newsly",
+        "publishedAt": "2026-11-28T16:54:49Z",
         "durationSeconds": 24,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "DIPnb3-1vmg",
-        "title": "Climate Change Is Accelerating: Droughts, Floods and Rising Seas #shorts",
-        "channel": "Let's Talk w/ Brandon",
-        "publishedAt": "2026-11-20T13:54:29Z",
-        "durationSeconds": 37,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "doxWuHpgetQ",
-        "title": "Super El Niño: India & Pakistan Flood Risks | UPSC GS3 #Shorts",
-        "channel": "Daily News Teller English",
-        "publishedAt": "2026-11-24T08:59:33Z",
-        "durationSeconds": 36,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "sudCAu3wetQ",
-        "title": "India Faces Extreme Weather Every Day | Sunita Narain - Raj Shamani #shorts",
-        "channel": "Raj Shamani Shorts",
-        "publishedAt": "2026-11-26T15:55:16Z",
-        "durationSeconds": 53,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "migration": [
       {
-        "id": "JlXdmi30yeM",
-        "title": "Kosovo Refugees Stranded as Macedonia Closes Its Border #shorts",
-        "channel": "The Enli Hamzai Podcast",
-        "publishedAt": "2026-10-30T17:37:58Z",
-        "durationSeconds": 123,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "MkgZsXTQWA4",
-        "title": "Oleshky Return: Refugees & Aid After Ceasefire #shorts",
-        "channel": "News360",
-        "publishedAt": "2026-11-01T13:40:57Z",
-        "durationSeconds": 12,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "XLiWlRuzgR4",
-        "title": "Why We Stopped Giving Ukrainian Refugees Food",
-        "channel": "Conor Clyne - New Europe Experience",
-        "publishedAt": "2026-11-05T00:06:19Z",
-        "durationSeconds": 123,
+        "id": "Wu5sDTBGz5I",
+        "title": "Storm batters Gaza, flooding displacement camps, destroying tents",
+        "channel": "Roya News English",
+        "publishedAt": "2026-11-09T06:50:28Z",
+        "durationSeconds": 28,
         "shortsHint": false,
         "verticalVerified": false
       },
       {
-        "id": "UhQPdWG6T0Q",
-        "title": "Angelina Jolie’s $1 Million Gift to Afghan Refugee",
-        "channel": "OTC Tower",
-        "publishedAt": "2026-10-21T12:00:18Z",
-        "durationSeconds": 11,
+        "id": "8iuelM_hgsk",
+        "title": "Palestinian boy weeps as Gaza displacement camp floods",
+        "channel": "Roya News English",
+        "publishedAt": "2026-11-07T23:27:57Z",
+        "durationSeconds": 61,
         "shortsHint": false,
         "verticalVerified": false
       },
       {
-        "id": "qWx9ITlX6dc",
-        "title": "3,300+ migrants reach tiny El Hierro island: emergency declared #Shorts #youtubeshorts #dailynews",
-        "channel": "NewSnap",
-        "publishedAt": "2026-11-16T14:18:02Z",
-        "durationSeconds": 31,
+        "id": "XpTW0-Bk3CM",
+        "title": "Heavy rains submerge displacement camps in Gaza City",
+        "channel": "Roya News English",
+        "publishedAt": "2026-11-09T04:52:43Z",
+        "durationSeconds": 110,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "S84Vqvxh3hc",
+        "title": "Gaza families in camp light fires with scrap as winter bites",
+        "channel": "Roya News English",
+        "publishedAt": "2026-11-12T04:36:03Z",
+        "durationSeconds": 117,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "RoTTu78ToLs",
+        "title": "Gaza’s displaced children celebrate World Children’s Day | AJ #shorts",
+        "channel": "Al Jazeera English",
+        "publishedAt": "2026-11-20T20:43:56Z",
+        "durationSeconds": 90,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -342,6 +342,7 @@
   },
   "recentlyShown": {
     "war": [
+      "CK4m7n_vyHA",
       "nfTmYWjYXIY",
       "HDUZB8iWcH0",
       "BQY3ml2DFe8",
@@ -350,7 +351,6 @@
       "Yrm_6s89rS4",
       "dbeeoSUyCwk",
       "I3R-wmDhDrE",
-      "CK4m7n_vyHA",
       "7DKgg0PTEk8",
       "a7OpGg6Dv1k",
       "lakVIl43eUw",
@@ -387,6 +387,7 @@
       "ZIs_ho8kFtI"
     ],
     "protests": [
+      "ApP9VMl2Mtc",
       "Bd6n4fqlBV0",
       "WuhIEp2wVjE",
       "3gfR7ujJOq0",
@@ -410,10 +411,10 @@
       "2Dtb2yoNLnk",
       "vSkddRFpTa4",
       "BvHRoiztUJU",
-      "pd-GvxRaBxg",
-      "j7AUX3DwoDg"
+      "pd-GvxRaBxg"
     ],
     "climate": [
+      "LQ4ktXeQVqQ",
       "6eDDPLVZ3VU",
       "0q4ZrRi_wnM",
       "xZ6wKrSWkAs",
@@ -440,6 +441,7 @@
       "bZvsALX1yYs"
     ],
     "migration": [
+      "vSLiEJ0dNkU",
       "Q_QBXciHKOk",
       "exqzOEeMxrI",
       "sJmQwBk1if8",
@@ -463,8 +465,7 @@
       "LfZrRECJRR8",
       "j8C9A1lp_xQ",
       "SMPQMYWvSKU",
-      "pr_HXyyBb-k",
-      "yVvsoPpHT5Q"
+      "pr_HXyyBb-k"
     ],
     "wealth": [
       "jutX4jkeG9A",
@@ -490,11 +491,11 @@
     ]
   },
   "lastChangedAt": {
-    "war": "2026-11-28T16:15:14.250216+00:00",
+    "war": "2026-11-29T16:21:31.370009+00:00",
     "animals": "2026-11-28T16:15:14.250216+00:00",
-    "protests": "2026-11-28T16:15:14.250216+00:00",
-    "climate": "2026-11-28T16:15:14.250216+00:00",
-    "migration": "2026-11-28T16:15:14.250216+00:00",
+    "protests": "2026-11-29T16:21:31.370009+00:00",
+    "climate": "2026-11-29T16:21:31.370009+00:00",
+    "migration": "2026-11-29T16:21:31.370009+00:00",
     "wealth": "2026-11-28T16:15:14.250216+00:00"
   },
   "blockedIds": {},
