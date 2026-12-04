@@ -1,63 +1,99 @@
 {
-  "updatedAt": "2026-12-03T09:10:26.547381+00:00",
+  "updatedAt": "2026-12-04T16:03:50.516695+00:00",
   "videos": {
     "war": {
-      "id": "UH9ynaozxVo",
-      "title": "UN: Reasonable Grounds Israel Committed War Crimes in Lebanon #Shorts",
-      "channel": "Trend Radar AI",
-      "publishedAt": "2026-12-02T13:30:48Z",
-      "durationSeconds": 50,
+      "id": "-7OiYqyGnxs",
+      "title": "Ukraine Unveils Secret Weapon! First Look - CONFLICT #Shorts",
+      "channel": "Modern Conflicts",
+      "publishedAt": "2026-12-01T20:04:47Z",
+      "durationSeconds": 52,
       "shortsHint": true,
       "verticalVerified": false
     },
     "animals": {
-      "id": "aZtyE2XmwaE",
-      "title": "Animal Rescue Corps calls for national animal abuse registry",
-      "channel": "WKRN News 2",
-      "publishedAt": "2026-11-16T12:47:52Z",
-      "durationSeconds": 112,
-      "shortsHint": false,
+      "id": "7mOIB1l1eQ8",
+      "title": "\"Certified humane\" labels indicate higher welfare standards for farm animals",
+      "channel": "Groceries Unpacked",
+      "publishedAt": "2026-11-30T13:19:50Z",
+      "durationSeconds": 19,
+      "shortsHint": true,
       "verticalVerified": false
     },
     "protests": {
-      "id": "y9CzolJTSaY",
-      "title": "Anti-Rama Protests Turn Violent! Students Smash Windows, Damage Streets in Albania #shorts #protest",
-      "channel": "ET Now World",
-      "publishedAt": "2026-12-01T04:42:56Z",
-      "durationSeconds": 42,
+      "id": "g3LFLp3iIP4",
+      "title": "Bahrain Protests: Citizens Rally Against Cleric Arrests #shorts",
+      "channel": "The Core Media",
+      "publishedAt": "2026-11-29T10:00:23Z",
+      "durationSeconds": 49,
       "shortsHint": true,
       "verticalVerified": false
     },
     "climate": {
-      "id": "A5Lb8wLcU8s",
-      "title": "Norfolk Flooding: 4th HIGHEST Tide EVER! Thanksgiving Storm Beat Hurricane Irene #Shorts",
-      "channel": "The Weather Brief",
-      "publishedAt": "2026-11-27T23:07:05Z",
-      "durationSeconds": 57,
+      "id": "6eDDPLVZ3VU",
+      "title": "Climate Crisis: Earth's Final Warning? 🌍🔥 | WORLD FOCUS #Shorts #worldfocus #국제뉴스 #글로벌이슈",
+      "channel": "WORLD FOCUS",
+      "publishedAt": "2026-11-12T23:45:11Z",
+      "durationSeconds": 43,
       "shortsHint": true,
       "verticalVerified": false
     },
     "migration": {
-      "id": "P_Di-2AOcSI",
-      "title": "100+ Migrants Die After Boat Capsizes Off Mauritania #Shorts",
-      "channel": "Globewake",
-      "publishedAt": "2026-12-01T14:28:51Z",
-      "durationSeconds": 16,
+      "id": "RVw8O6iFerc",
+      "title": "Canada H&C Explained #Shorts",
+      "channel": "Free Migrant Mentor",
+      "publishedAt": "2026-11-29T05:01:06Z",
+      "durationSeconds": 133,
       "shortsHint": true,
       "verticalVerified": false
     },
     "wealth": {
-      "id": "YMVbfUVBWRg",
-      "title": "Are Billionaires Ethical? The Debate Over Wealth and Starlink #shorts",
-      "channel": "Prime Cuts Media",
-      "publishedAt": "2026-11-17T02:00:31Z",
-      "durationSeconds": 61,
+      "id": "YFRSPdjLSYM",
+      "title": "Singapore's Rich Earn 36x More Than Its Poor. Then... #shorts",
+      "channel": "Decodonomics",
+      "publishedAt": "2026-11-08T13:00:16Z",
+      "durationSeconds": 51,
       "shortsHint": true,
       "verticalVerified": false
     }
   },
   "alternatives": {
     "war": [
+      {
+        "id": "jAcXkbvdU3k",
+        "title": "Gaza to Ukraine to Sudan | Civilians Deserve Protection 🕊️ #shorts",
+        "channel": "Global Ethical Leadership Alliance",
+        "publishedAt": "2026-11-29T21:40:13Z",
+        "durationSeconds": 86,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "s6iTBbjnmh0",
+        "title": "Kyiv hit by deadly drone strikes as NATO, Gaza and Sudan crises deepen | 360LiveNews #Shorts",
+        "channel": "360LiveNews - UK",
+        "publishedAt": "2026-12-03T08:53:47Z",
+        "durationSeconds": 112,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "9X3Dw3JcevM",
+        "title": "Sudan Alliance Shifts: UAE Pulls Out 🇸🇩 #Shorts",
+        "channel": "Modern Conflicts",
+        "publishedAt": "2026-12-02T20:02:39Z",
+        "durationSeconds": 50,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "VOUUN-DBpGE",
+        "title": "Russian Missile Hits Kharkiv Bus Station, Rubio NATO Warning, UAE Quits Sudan Quad | Dec 2 #shorts",
+        "channel": "World Top 5",
+        "publishedAt": "2026-12-02T13:43:29Z",
+        "durationSeconds": 136,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
       {
         "id": "gsbjxLaSCNQ",
         "title": "Somalia Strikes: Civilians Lost in UAE-US Ops #Shorts",
@@ -66,139 +102,112 @@
         "durationSeconds": 54,
         "shortsHint": true,
         "verticalVerified": false
-      },
-      {
-        "id": "5TIe8xnWx9k",
-        "title": "Somalia: UAE-US Strikes Claim Civilian Lives #Shorts",
-        "channel": "Modern Conflicts",
-        "publishedAt": "2026-11-30T20:02:55Z",
-        "durationSeconds": 46,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "t9GrxKEDjs0",
-        "title": "UN Investigation Accuses Israel of War Crimes in Lebanon #shorts",
-        "channel": "GLOBALNEWS11 HOT NEWS EVERYDAY",
-        "publishedAt": "2026-12-01T11:26:47Z",
-        "durationSeconds": 48,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "F-J4l_nczdk",
-        "title": "Saudi Says Evacuate. Houthis: Evacuate Jeddah | Iran War #Shorts",
-        "channel": "Theater Lines",
-        "publishedAt": "2026-11-29T14:18:11Z",
-        "durationSeconds": 59,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "3FG2a2-8vJU",
-        "title": "Israel: Possible Crimes Against Humanity, UN Says #Shorts",
-        "channel": "Minute Desk",
-        "publishedAt": "2026-12-02T18:27:31Z",
-        "durationSeconds": 58,
-        "shortsHint": true,
-        "verticalVerified": false
       }
     ],
     "animals": [
       {
-        "id": "MekZ-s-Qm7g",
-        "title": "Perth Puppy Farmer Jailed for Animal Cruelty #shorts",
-        "channel": "DAILY WA",
-        "publishedAt": "2026-10-28T11:29:27Z",
-        "durationSeconds": 84,
+        "id": "NFdYkj6jqMU",
+        "title": "How Does a Dairy Farm Milk Cows Every Day? #shorts",
+        "channel": "ChewsOnThis",
+        "publishedAt": "2026-12-02T13:09:52Z",
+        "durationSeconds": 112,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "6nJpxehsX7w",
-        "title": "Animal Rescue: What Happens After a Large-Scale Seizure? #shorts",
-        "channel": "Behind the Thin Blue Line",
-        "publishedAt": "2026-10-23T10:58:40Z",
-        "durationSeconds": 87,
+        "id": "MChEA8hkHiw",
+        "title": "Factory Farming and Food Access: The Battle for Health #shorts",
+        "channel": "Wayne Dorband",
+        "publishedAt": "2026-11-22T21:00:36Z",
+        "durationSeconds": 65,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "4libXg-hSWQ",
-        "title": "जागृति मिश्रा का डॉग शेल्टर तोड़ दिया! 😱 बेजुबान कुत्तों का क्या होगा? 💔 #Shorts",
-        "channel": "Maikal Zoryn",
-        "publishedAt": "2026-10-26T04:31:30Z",
-        "durationSeconds": 37,
+        "id": "IWhPpqAxPRQ",
+        "title": "Factory Farming and Food Access: The Battle for Health #shorts",
+        "channel": "EAT Webinars",
+        "publishedAt": "2026-11-22T20:59:22Z",
+        "durationSeconds": 65,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "8q8UcE1pKM8",
-        "title": "Deputies Heard Crying Under the Dirt. What Florida Law Says Now",
-        "channel": "Lights On Files",
-        "publishedAt": "2026-11-06T03:00:52Z",
-        "durationSeconds": 31,
-        "shortsHint": false,
+        "id": "rFB5ZnPlIFo",
+        "title": "ഒരു ഗ്ലാസ് പശു പാലിന് പിന്നിലെ  പീഡനം 😳#shorts #shortvideo #short #viral #trending #youtubeshorts",
+        "channel": "Kiran Kumar",
+        "publishedAt": "2026-11-25T11:30:17Z",
+        "durationSeconds": 66,
+        "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "SkPoChbiCSI",
-        "title": "घूसखोरों ने तुड़वावाई गौशाला! 😢",
-        "channel": "Rishab's Rarety",
-        "publishedAt": "2026-10-24T14:00:11Z",
-        "durationSeconds": 37,
+        "id": "o0pMt3rfaZQ",
+        "title": "Do Animals Suffer Like Children? #animals #factoryfarming #pork #pig #vegan #animalwelfare",
+        "channel": "Jake Aston",
+        "publishedAt": "2026-11-22T10:19:18Z",
+        "durationSeconds": 48,
         "shortsHint": false,
         "verticalVerified": false
       }
     ],
     "protests": [
       {
-        "id": "4pQuI0t8g7o",
-        "title": "France Protests Escalate Into Street Clashes #shorts",
-        "channel": "Johnnyblue1tv",
-        "publishedAt": "2026-12-01T21:57:33Z",
-        "durationSeconds": 123,
+        "id": "03k3N62P7oQ",
+        "title": "Why Did Albania's Independence Day Protest Turn Violent? #Shorts",
+        "channel": "World in 40",
+        "publishedAt": "2026-11-29T22:00:02Z",
+        "durationSeconds": 45,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "z8eozsav1sA",
-        "title": "Chennai Loop Road Eviction: Why Fishermen Protested | UPSC GS2 #Shorts",
-        "channel": "Daily News Teller English",
-        "publishedAt": "2026-11-30T19:36:14Z",
-        "durationSeconds": 53,
+        "id": "2X__rkLN3GA",
+        "title": "Police deploy TEAR GAS in Brussels to disperse riots #foxnews #news #shorts #europe #protest",
+        "channel": "Fox News",
+        "publishedAt": "2026-11-23T20:30:30Z",
+        "durationSeconds": 37,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "jnwBGMcQGCQ",
-        "title": "Cost of living protests sweep across Europe | mindset #Shorts",
-        "channel": "Rewire Your Life Daily",
-        "publishedAt": "2026-11-20T21:14:57Z",
-        "durationSeconds": 60,
+        "id": "SrzvU15GNO8",
+        "title": "अल्बानिया: आज़ादी के दिन पुलिस ने वॉटर कैनन क्यों चलाई? #Shorts",
+        "channel": "Synth Bear Labs",
+        "publishedAt": "2026-11-28T18:31:28Z",
+        "durationSeconds": 47,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "28dBdazadbg",
-        "title": "Cost of Living Protests Sweep Europe: Thousands Mobilize #Shorts",
-        "channel": "Rapid Spark",
-        "publishedAt": "2026-11-21T09:30:05Z",
-        "durationSeconds": 30,
+        "id": "awT9k1G4rC4",
+        "title": "Rally sa Metro Colon: Nasuko ang mga Protester sa Effigy #shorts",
+        "channel": "Atty. Ruphil Fernandez Bañoc",
+        "publishedAt": "2026-11-17T05:19:26Z",
+        "durationSeconds": 83,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "BaR951_P46k",
-        "title": "Toulouse, Marseille, Barcelona: streets on fire after protests 🇫🇷🇪🇸 #shorts",
-        "channel": "UNREST POV",
-        "publishedAt": "2026-11-18T19:00:03Z",
-        "durationSeconds": 22,
+        "id": "eMNAUpW544I",
+        "title": "Cebu City Police defends action during violent clash with protesters #shorts | Unang Balita",
+        "channel": "GMA News",
+        "publishedAt": "2026-11-17T03:35:16Z",
+        "durationSeconds": 54,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "climate": [
+      {
+        "id": "A5Lb8wLcU8s",
+        "title": "Norfolk Flooding: 4th HIGHEST Tide EVER! Thanksgiving Storm Beat Hurricane Irene #Shorts",
+        "channel": "The Weather Brief",
+        "publishedAt": "2026-11-27T23:07:05Z",
+        "durationSeconds": 57,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
       {
         "id": "PXfNIkfS6f4",
         "title": "Florida FLOOD ALERT: St. Johns River Breaks 73-Year Record — More Flooding Ahead! #Shorts",
@@ -234,65 +243,92 @@
         "durationSeconds": 55,
         "shortsHint": true,
         "verticalVerified": false
-      },
-      {
-        "id": "DIPnb3-1vmg",
-        "title": "Climate Change Is Accelerating: Droughts, Floods and Rising Seas #shorts",
-        "channel": "Let's Talk w/ Brandon",
-        "publishedAt": "2026-11-20T13:54:29Z",
-        "durationSeconds": 37,
-        "shortsHint": true,
-        "verticalVerified": false
       }
     ],
     "migration": [
       {
-        "id": "TbQxUwulsFc",
-        "title": "Migrants caravan in Mexico walks towards US border | AJ #shorts",
-        "channel": "Al Jazeera English",
-        "publishedAt": "2026-11-21T11:04:08Z",
-        "durationSeconds": 112,
+        "id": "JlXdmi30yeM",
+        "title": "Kosovo Refugees Stranded as Macedonia Closes Its Border #shorts",
+        "channel": "The Enli Hamzai Podcast",
+        "publishedAt": "2026-10-30T17:37:58Z",
+        "durationSeconds": 123,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "5dDJ53S27UE",
-        "title": "Migrants Head for a Border That’s Still Closed #shorts",
-        "channel": "American Patriots for Convention of States",
-        "publishedAt": "2026-11-20T17:33:29Z",
+        "id": "MkgZsXTQWA4",
+        "title": "Oleshky Return: Refugees & Aid After Ceasefire #shorts",
+        "channel": "News360",
+        "publishedAt": "2026-11-01T13:40:57Z",
+        "durationSeconds": 12,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "XLiWlRuzgR4",
+        "title": "Why We Stopped Giving Ukrainian Refugees Food",
+        "channel": "Conor Clyne - New Europe Experience",
+        "publishedAt": "2026-11-05T00:06:19Z",
+        "durationSeconds": 123,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "UhQPdWG6T0Q",
+        "title": "Angelina Jolie’s $1 Million Gift to Afghan Refugee",
+        "channel": "OTC Tower",
+        "publishedAt": "2026-10-21T12:00:18Z",
+        "durationSeconds": 11,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "qWx9ITlX6dc",
+        "title": "3,300+ migrants reach tiny El Hierro island: emergency declared #Shorts #youtubeshorts #dailynews",
+        "channel": "Glasswork Legends",
+        "publishedAt": "2026-11-16T14:18:02Z",
         "durationSeconds": 31,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "yw0RCxwu3oE",
-        "title": "18 Belarus Sent Migrants to Poland's Border  Poland Called It an Attack",
-        "channel": "AXIAL Documentation",
-        "publishedAt": "2026-11-18T16:30:24Z",
-        "durationSeconds": 41,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "fQq_cEZwTN4",
-        "title": "🇪🇸 Spain El Hierro: field hospital for migrants, 16,000 this year #Shorts",
-        "channel": "EUborderNews1",
-        "publishedAt": "2026-11-19T16:41:22Z",
-        "durationSeconds": 60,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "Ymbz8UisDTg",
-        "title": "Migrant caravan sparks STARK warning over US border limits #shorts",
-        "channel": "Fox Business",
-        "publishedAt": "2026-11-12T19:00:02Z",
-        "durationSeconds": 49,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "wealth": [
+      {
+        "id": "_Sny8NI0M8Y",
+        "title": "Taxing the Rich Could End Poverty—So Why Aren’t We? #shorts",
+        "channel": "PodUniClips",
+        "publishedAt": "2026-11-06T19:53:22Z",
+        "durationSeconds": 125,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "_Wtot9E-jKw",
+        "title": "Luxembourg Is Rich. So Why Isn’t Everyone? #luxembourg #costofliving   #shorts",
+        "channel": "Pastmancy",
+        "publishedAt": "2026-11-05T09:56:05Z",
+        "durationSeconds": 61,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "LjugsMv-5zE",
+        "title": "₹15,000 Crore Luxury… And a Slum Just Minutes Away! 😱 Mumbai's Shocking Reality 🇮🇳‎⁨@AbhishekKar⁩ ",
+        "channel": "KUCH BHI INDIA",
+        "publishedAt": "2026-10-30T16:28:58Z",
+        "durationSeconds": 51,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "YMVbfUVBWRg",
+        "title": "Are Billionaires Ethical? The Debate Over Wealth and Starlink #shorts",
+        "channel": "Prime Cuts Media",
+        "publishedAt": "2026-11-17T02:00:31Z",
+        "durationSeconds": 61,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
       {
         "id": "Zvko3ilQr3s",
         "title": "5% wealth tax on California billionaires defeated #Shorts",
@@ -301,47 +337,12 @@
         "durationSeconds": 34,
         "shortsHint": true,
         "verticalVerified": false
-      },
-      {
-        "id": "LGUcI5xzONI",
-        "title": "3,428 PEOPLE. 20 TRILLION DOLLARS 💥 #shorts #whatif",
-        "channel": "What If Lab For You",
-        "publishedAt": "2026-11-18T08:30:20Z",
-        "durationSeconds": 37,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "h5C-NWSkh24",
-        "title": "The Richest 1% Are Taking Over America 🇺🇸💰 #shorts #politics",
-        "channel": "The World Decoded",
-        "publishedAt": "2026-11-15T20:25:15Z",
-        "durationSeconds": 41,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "ZSPJ2xSlmeQ",
-        "title": "Bill Gates Wants Billionaires Taxed: Why He Says Charity Can't Fix Inequality #shorts",
-        "channel": "Lama Stories",
-        "publishedAt": "2026-11-08T09:28:25Z",
-        "durationSeconds": 112,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "KAa2DOUyvrE",
-        "title": "Bill Gates Says Tax the Billionaires — Even Him — As AI Makes the Rich Richer #Shorts",
-        "channel": "Economic edge",
-        "publishedAt": "2026-11-08T02:21:06Z",
-        "durationSeconds": 116,
-        "shortsHint": true,
-        "verticalVerified": false
       }
     ]
   },
   "recentlyShown": {
     "war": [
+      "-7OiYqyGnxs",
       "UH9ynaozxVo",
       "CK4m7n_vyHA",
       "sXU3V2tdX-o",
@@ -365,10 +366,10 @@
       "jBFMRnBJ2HE",
       "S8pry2iF_B8",
       "o-4yAch72jI",
-      "ebTQ2mNimdo",
-      "Tvw5Z58UOaU"
+      "ebTQ2mNimdo"
     ],
     "animals": [
+      "7mOIB1l1eQ8",
       "aZtyE2XmwaE",
       "OLE15wfTi0o",
       "TrzNrSl6RBY",
@@ -389,6 +390,7 @@
       "ZIs_ho8kFtI"
     ],
     "protests": [
+      "g3LFLp3iIP4",
       "y9CzolJTSaY",
       "8Ppnr6oNK2g",
       "vOB1AZDN8D8",
@@ -412,15 +414,14 @@
       "CWAVO9T6f5I",
       "DTAhNGxXiNU",
       "v5EvAsalhM8",
-      "vWt0OtNWKok",
-      "2Dtb2yoNLnk"
+      "vWt0OtNWKok"
     ],
     "climate": [
+      "6eDDPLVZ3VU",
       "A5Lb8wLcU8s",
       "9mRyd0FWDa8",
       "nDFNEQIYFUQ",
       "LQ4ktXeQVqQ",
-      "6eDDPLVZ3VU",
       "0q4ZrRi_wnM",
       "xZ6wKrSWkAs",
       "M_8ruP-lKkk",
@@ -443,6 +444,7 @@
       "UqoqbodJCm4"
     ],
     "migration": [
+      "RVw8O6iFerc",
       "P_Di-2AOcSI",
       "Wu5sDTBGz5I",
       "L8GUilY5Kmc",
@@ -466,17 +468,16 @@
       "PEc2axpXn8s",
       "ADUchMQhg5Y",
       "MZN66PpPCIg",
-      "ZKRenwjmA-w",
-      "LfZrRECJRR8"
+      "ZKRenwjmA-w"
     ],
     "wealth": [
+      "YFRSPdjLSYM",
       "YMVbfUVBWRg",
       "qrBJ05on7Sc",
       "jutX4jkeG9A",
       "pTKghRhPD3A",
       "v1-8t0H4U5I",
       "4bSMFusyPnY",
-      "YFRSPdjLSYM",
       "RkQZ1Kds8-w",
       "_Wtot9E-jKw",
       "YOVbDNpIrHg",
@@ -495,12 +496,12 @@
     ]
   },
   "lastChangedAt": {
-    "war": "2026-12-03T09:10:26.547381+00:00",
-    "animals": "2026-12-03T09:10:26.547381+00:00",
-    "protests": "2026-12-03T09:10:26.547381+00:00",
-    "climate": "2026-12-03T09:10:26.547381+00:00",
-    "migration": "2026-12-03T09:10:26.547381+00:00",
-    "wealth": "2026-12-03T09:10:26.547381+00:00"
+    "war": "2026-12-04T16:03:50.516695+00:00",
+    "animals": "2026-12-04T16:03:50.516695+00:00",
+    "protests": "2026-12-04T16:03:50.516695+00:00",
+    "climate": "2026-12-04T16:03:50.516695+00:00",
+    "migration": "2026-12-04T16:03:50.516695+00:00",
+    "wealth": "2026-12-04T16:03:50.516695+00:00"
   },
   "blockedIds": {},
   "formatPolicy": "shorts-preferred-unverified",
