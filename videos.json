@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09T22:33:18.409074+00:00",
+  "updatedAt": "2026-12-11T00:20:41.039684+00:00",
   "videos": {
     "war": {
-      "id": "cwnHZjwmpug",
-      "title": "Gaza Before vs After War #Shorts #Gaza #History #FreePalestine",
-      "channel": "Historix Cyma",
-      "publishedAt": "2026-12-08T12:41:17Z",
-      "durationSeconds": 17,
+      "id": "p1plAnVsyWQ",
+      "title": "380,000 Forced From Their Homes — Both Sides of the Yemen War #shorts",
+      "channel": "The Yemen Brief",
+      "publishedAt": "2026-12-09T10:30:24Z",
+      "durationSeconds": 43,
       "shortsHint": true,
       "verticalVerified": false
     },
@@ -20,29 +20,29 @@
       "verticalVerified": false
     },
     "protests": {
-      "id": "h8gNN0NZWV8",
-      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests | AJ Shorts",
-      "channel": "Al Jazeera English",
-      "publishedAt": "2026-12-07T03:23:08Z",
-      "durationSeconds": 44,
-      "shortsHint": true,
+      "id": "2XSLqHD2iJA",
+      "title": "Chennai Protest Over Street Dog Deaths, Activists Accuse Corporation Of ABC Centre Mismanagement",
+      "channel": "India Today",
+      "publishedAt": "2026-11-24T02:30:21Z",
+      "durationSeconds": 61,
+      "shortsHint": false,
       "verticalVerified": false
     },
     "climate": {
-      "id": "o-PJhg75YX8",
-      "title": "Maldives Braces for Severe Cyclone Kaani Winds and Floods#shorts #maldives #cyclonekaani #weatherale",
-      "channel": "Everyday Discovery ",
-      "publishedAt": "2026-12-09T18:36:21Z",
-      "durationSeconds": 25,
+      "id": "OMCXtOIoJoQ",
+      "title": "Cyclone Kaani: Sri Lanka Floods RIGHT NOW — 23,000 Affected #shorts #flood",
+      "channel": "ShockFrontEarth",
+      "publishedAt": "2026-12-09T18:51:42Z",
+      "durationSeconds": 51,
       "shortsHint": true,
       "verticalVerified": false
     },
     "migration": {
-      "id": "0-GvjemqZpA",
-      "title": "Migrants battle waves as Channel deaths mount!",
-      "channel": "ARB24News",
-      "publishedAt": "2026-12-06T21:00:10Z",
-      "durationSeconds": 24,
+      "id": "TM3OtXLR24g",
+      "title": "Gaza Floods Hit 220,000 Displaced 🌊 🇵🇸",
+      "channel": "Planet Bulletin",
+      "publishedAt": "2026-12-10T16:30:36Z",
+      "durationSeconds": 31,
       "shortsHint": true,
       "verticalVerified": false
     },
@@ -59,6 +59,33 @@
   "alternatives": {
     "war": [
       {
+        "id": "CK4m7n_vyHA",
+        "title": "300,000 Flee Yemen's New War: The Iran War's Hidden Front #shorts",
+        "channel": "Aura Briefing",
+        "publishedAt": "2026-11-02T14:12:55Z",
+        "durationSeconds": 58,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "D9pzNQHbH8E",
+        "title": "Gaza: Israeli Airstrike Hits Metal Foundry, Kills 3; Fire Erupts At Nearby Displaced Persons' Camp",
+        "channel": "India Today Global",
+        "publishedAt": "2026-11-11T04:45:18Z",
+        "durationSeconds": 65,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "cwnHZjwmpug",
+        "title": "Gaza Before vs After War #Shorts #Gaza #History #FreePalestine",
+        "channel": "Historix Cyma",
+        "publishedAt": "2026-12-08T12:41:17Z",
+        "durationSeconds": 17,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
         "id": "hYrhDpk6tm4",
         "title": "100+ States Pledge War Rules—Will It Change Conflict? #war",
         "channel": "Blomstra Insights",
@@ -73,33 +100,6 @@
         "channel": "Pillar News",
         "publishedAt": "2026-12-09T16:38:09Z",
         "durationSeconds": 11,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "t_FCKl6rv1U",
-        "title": "The Ceasefire Just Broke | Thailand–Cambodia Border War #Shorts",
-        "channel": "Map Mysteries",
-        "publishedAt": "2026-12-08T15:04:28Z",
-        "durationSeconds": 61,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "uUm62gfXRtw",
-        "title": "UN UKRAINE 33 Civilians Killed in 3 Days 💔 #shorts",
-        "channel": "Indeed Global",
-        "publishedAt": "2026-12-07T16:12:06Z",
-        "durationSeconds": 72,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "x7f0btrw4h4",
-        "title": "F-16s Over Cambodia: Trump's 6-Week-Old Ceasefire Just Collapsed #Shorts",
-        "channel": "Daily News Shorts",
-        "publishedAt": "2026-12-09T17:17:42Z",
-        "durationSeconds": 56,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -153,141 +153,141 @@
     ],
     "protests": [
       {
-        "id": "IguVXF7XKUg",
-        "title": "France Protests: Marseille Students Blockade School as Youth Protests Intensify | WION Shorts",
-        "channel": "WION",
-        "publishedAt": "2026-12-07T10:20:24Z",
-        "durationSeconds": 88,
+        "id": "oAe5i-sFLPU",
+        "title": "Water Cannon Fired at Young Protesters Outside Meta's Office",
+        "channel": "Maya Decodes – Today’s News",
+        "publishedAt": "2026-11-28T23:30:30Z",
+        "durationSeconds": 69,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "OUziQ25y5yg",
+        "title": "大型项目审批压到一年，素里为何反对？",
+        "channel": "BurnabyHouse",
+        "publishedAt": "2026-11-13T23:41:25Z",
+        "durationSeconds": 55,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "iNFzgl9HEjI",
-        "title": "Hezbollah supporters set bins ablaze in Beirut!",
-        "channel": "ARB24News",
-        "publishedAt": "2026-12-08T20:30:12Z",
-        "durationSeconds": 24,
+        "id": "g-m3hbZRBFI",
+        "title": "\"MORE SCARED OF US THAN MICROSOFT\" - Anti-AI protest in Amsterdam | Global news",
+        "channel": "Valence News",
+        "publishedAt": "2026-11-07T15:54:50Z",
+        "durationSeconds": 37,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "y-yZNA5UVnw",
-        "title": "Protests Escalate as Tear Gas Fills the Streets #shorts",
-        "channel": "Johnnyblue1tv",
-        "publishedAt": "2026-12-02T03:57:32Z",
-        "durationSeconds": 23,
-        "shortsHint": true,
+        "id": "-uChzIAVRg8",
+        "title": "Hunger Strike At AI HQ: The Tech War Just Escalated!",
+        "channel": "RespawnReport",
+        "publishedAt": "2026-11-27T14:03:15Z",
+        "durationSeconds": 33,
+        "shortsHint": false,
         "verticalVerified": false
       },
       {
-        "id": "zwQ04W09G30",
-        "title": "Wait for pakistan😂 🔥THE WORLD IS RISING! #shorts",
-        "channel": "World Political Zone ",
-        "publishedAt": "2026-12-05T12:07:10Z",
-        "durationSeconds": 17,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "4pQuI0t8g7o",
-        "title": "France Protests Escalate Into Street Clashes #shorts",
-        "channel": "Johnnyblue1tv",
-        "publishedAt": "2026-12-01T21:57:33Z",
-        "durationSeconds": 123,
+        "id": "DTAhNGxXiNU",
+        "title": "Contested Election: Report Details Activists’ Protest Training #shorts",
+        "channel": "We the People Convention",
+        "publishedAt": "2026-10-29T14:23:47Z",
+        "durationSeconds": 58,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "climate": [
       {
-        "id": "J1mUE19P5dE",
-        "title": "Pacific Northwest STORM: 3 Dangerous Threats Hit at Once! #shorts  #extremeweather #Storm #usweather",
-        "channel": "US Weather Brief",
-        "publishedAt": "2026-12-02T18:37:33Z",
-        "durationSeconds": 45,
+        "id": "URdMYsDBAco",
+        "title": "BREAKING: Cyclone Kaani Alert! Sri Lanka Floods & Maldives Brace for Storm || US1 TV #shorts",
+        "channel": "US1 Television Inc",
+        "publishedAt": "2026-12-09T18:25:24Z",
+        "durationSeconds": 42,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "XTHJN1ycd8E",
-        "title": "SUPER EL NIÑO IS COMING! 🌍🔥 2027 Could Bring Extreme Weather to the World!#short#shorts",
-        "channel": "Factofaz",
-        "publishedAt": "2026-12-07T16:04:32Z",
-        "durationSeconds": 43,
+        "id": "vW1oSMCe4lo",
+        "title": "Paraguay Storm Disaster: 12 Dead, Asunción Without Power #shorts #storm",
+        "channel": "ShockFrontEarth",
+        "publishedAt": "2026-12-10T15:17:36Z",
+        "durationSeconds": 51,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "rr9TyCCfKp4",
-        "title": "This Hot Stripe of Ocean Is Flooding California 😳 #shorts",
-        "channel": "Fact O Real",
-        "publishedAt": "2026-12-08T04:40:15Z",
-        "durationSeconds": 39,
+        "id": "D5J5EVrKN5s",
+        "title": "Category 3 Hurricane Hits Mexico! Powerful Storm Near Baja California 😱🌪️ #BreakingNews",
+        "channel": "Frontline Geooi",
+        "publishedAt": "2026-12-07T13:00:33Z",
+        "durationSeconds": 65,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "wGaB2hBGFrI",
-        "title": "2 Atmospheric Rivers Are Targeting the Northwest This Week! #Shorts",
-        "channel": "Anthony Jackson",
-        "publishedAt": "2026-12-08T22:00:01Z",
-        "durationSeconds": 55,
+        "id": "so8wBVuLEss",
+        "title": "Paraguay Storm Disaster 2026 | 12 Dead, Massive Damage | World News Today",
+        "channel": "MN Spotlight",
+        "publishedAt": "2026-12-10T13:59:34Z",
+        "durationSeconds": 44,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "_PJZ3camBkc",
-        "title": "Level 4 Flood Threat: 13 Million People at Risk in Los Angeles #shorts  #usweather #extremeweather",
-        "channel": "US Weather Brief",
-        "publishedAt": "2026-12-02T13:56:37Z",
-        "durationSeconds": 46,
+        "id": "hLhlVHypOQY",
+        "title": "Sri Lanka Cyclone Kaani - 23,713 People Affected #Shorts",
+        "channel": "Atlantic Weather Daily",
+        "publishedAt": "2026-12-09T17:06:48Z",
+        "durationSeconds": 38,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "migration": [
       {
-        "id": "6TTqgiaesm4",
-        "title": "🇬🇧 UK Channel: 823 migrants cross in 13 boats, record day #Shorts",
-        "channel": "EUborderNews1",
-        "publishedAt": "2026-12-06T16:21:54Z",
-        "durationSeconds": 19,
+        "id": "8hC1pKOAIsA",
+        "title": "Gaza Floods: Displaced Families Struggle as Heavy Rain Hits Tent Camps #shorts",
+        "channel": "TehTimes Global ",
+        "publishedAt": "2026-12-03T22:54:51Z",
+        "durationSeconds": 30,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "kAYyAXJPIZ0",
-        "title": "Migrants Fall Overboard 🚨#Mediterranean #Libya #Frontex #Shorts",
-        "channel": "Morning Press",
-        "publishedAt": "2026-12-09T12:00:22Z",
-        "durationSeconds": 99,
+        "id": "Y1ajjjkwKKY",
+        "title": "Winter rains dramatically worsen conditions for displaced Palestinians in Gaza | DW News",
+        "channel": "DW News",
+        "publishedAt": "2026-12-04T18:00:29Z",
+        "durationSeconds": 71,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
+        "id": "LfZrRECJRR8",
+        "title": "Heavy rains flood more than 70,000 tents in refugee camps across Gaza #Shorts",
+        "channel": "Livestock Press",
+        "publishedAt": "2026-11-07T21:58:39Z",
+        "durationSeconds": 17,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "GS_273UZD5Q",
-        "title": "300 migrants forcent la frontière espagnole #shorts",
-        "channel": "L'Effet Papillon - Reportages internationaux",
-        "publishedAt": "2026-12-07T09:00:36Z",
-        "durationSeconds": 81,
-        "shortsHint": true,
+        "id": "AYJ5GNekjUY",
+        "title": "Second storm floods Gaza, putting thousands of displaced children at risk",
+        "channel": "Roya News English",
+        "publishedAt": "2026-12-03T05:07:19Z",
+        "durationSeconds": 120,
+        "shortsHint": false,
         "verticalVerified": false
       },
       {
-        "id": "TbQxUwulsFc",
-        "title": "Migrants caravan in Mexico walks towards US border | AJ #shorts",
-        "channel": "Al Jazeera English",
-        "publishedAt": "2026-11-21T11:04:08Z",
-        "durationSeconds": 112,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "5dDJ53S27UE",
-        "title": "Migrants Head for a Border That’s Still Closed #shorts",
-        "channel": "American Patriots for Convention of States",
-        "publishedAt": "2026-11-20T17:33:29Z",
-        "durationSeconds": 31,
+        "id": "ADUchMQhg5Y",
+        "title": "UN warns millions displaced in Sudan risk losing shelter as aid funds run low #Shorts",
+        "channel": "360LiveNews - UK",
+        "publishedAt": "2026-11-06T23:45:26Z",
+        "durationSeconds": 16,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -342,6 +342,7 @@
   },
   "recentlyShown": {
     "war": [
+      "p1plAnVsyWQ",
       "cwnHZjwmpug",
       "D9pzNQHbH8E",
       "mudoerSv5eE",
@@ -365,8 +366,7 @@
       "rygr-VeyelE",
       "0wjP5z35VNQ",
       "em0uN-nzqJo",
-      "qs_oHW9hrsE",
-      "ljCIrQ5EVmU"
+      "qs_oHW9hrsE"
     ],
     "animals": [
       "5ry4bLM5Wj4",
@@ -393,6 +393,7 @@
       "ZIs_ho8kFtI"
     ],
     "protests": [
+      "2XSLqHD2iJA",
       "h8gNN0NZWV8",
       "BpBW5zRXlvA",
       "FgUACp4LXmI",
@@ -416,10 +417,10 @@
       "G-r8A_sKtZQ",
       "IocvhXjgMaw",
       "jR3-BaOnRTU",
-      "EK-ir2fo15I",
-      "Csbwv1yKdhk"
+      "EK-ir2fo15I"
     ],
     "climate": [
+      "OMCXtOIoJoQ",
       "o-PJhg75YX8",
       "BJKnvJbt9cU",
       "6eDDPLVZ3VU",
@@ -443,10 +444,10 @@
       "5GsZRvgU_4I",
       "gVjS_qL_w7w",
       "_HqIMvxzYX8",
-      "w5L1diisXeg",
-      "hfmNRpH7sKw"
+      "w5L1diisXeg"
     ],
     "migration": [
+      "TM3OtXLR24g",
       "0-GvjemqZpA",
       "-GrBrU7NASM",
       "C_8UWLP-eHo",
@@ -470,8 +471,7 @@
       "ubXWZCTXoWw",
       "JXyIxlj8kO8",
       "Cek9CkpNBtA",
-      "fX-1YD0tXt8",
-      "S_hQbEFX3c0"
+      "fX-1YD0tXt8"
     ],
     "wealth": [
       "U1wyzUG7qvA",
@@ -502,11 +502,11 @@
     ]
   },
   "lastChangedAt": {
-    "war": "2026-12-09T22:33:18.409074+00:00",
+    "war": "2026-12-11T00:20:41.039684+00:00",
     "animals": "2026-12-09T22:33:18.409074+00:00",
-    "protests": "2026-12-09T22:33:18.409074+00:00",
-    "climate": "2026-12-09T22:33:18.409074+00:00",
-    "migration": "2026-12-09T22:33:18.409074+00:00",
+    "protests": "2026-12-11T00:20:41.039684+00:00",
+    "climate": "2026-12-11T00:20:41.039684+00:00",
+    "migration": "2026-12-11T00:20:41.039684+00:00",
     "wealth": "2026-12-09T22:33:18.409074+00:00"
   },
   "blockedIds": {},
