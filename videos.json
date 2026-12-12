@@ -1,99 +1,63 @@
 {
-  "updatedAt": "2026-12-11T00:20:41.039684+00:00",
+  "updatedAt": "2026-12-12T00:37:13.196746+00:00",
   "videos": {
     "war": {
-      "id": "p1plAnVsyWQ",
-      "title": "380,000 Forced From Their Homes — Both Sides of the Yemen War #shorts",
-      "channel": "The Yemen Brief",
-      "publishedAt": "2026-12-09T10:30:24Z",
-      "durationSeconds": 43,
+      "id": "hYrhDpk6tm4",
+      "title": "100+ States Pledge War Rules—Will It Change Conflict? #war",
+      "channel": "Blomstra Insights",
+      "publishedAt": "2026-12-08T07:19:53Z",
+      "durationSeconds": 53,
       "shortsHint": true,
       "verticalVerified": false
     },
     "animals": {
-      "id": "5ry4bLM5Wj4",
-      "title": "Zoe Rosenberg takes the stand in the Chicken Rescue Trial",
-      "channel": "Shaka Smith",
-      "publishedAt": "2026-11-23T20:17:48Z",
-      "durationSeconds": 62,
-      "shortsHint": false,
+      "id": "ox3p3-8T9jI",
+      "title": "Cops Find Dog Neglected, Owner Facing Charges (Part 2 of 2)",
+      "channel": "Open Docket - True Crime",
+      "publishedAt": "2026-12-05T20:34:32Z",
+      "durationSeconds": 109,
+      "shortsHint": true,
       "verticalVerified": false
     },
     "protests": {
-      "id": "2XSLqHD2iJA",
-      "title": "Chennai Protest Over Street Dog Deaths, Activists Accuse Corporation Of ABC Centre Mismanagement",
-      "channel": "India Today",
-      "publishedAt": "2026-11-24T02:30:21Z",
-      "durationSeconds": 61,
-      "shortsHint": false,
+      "id": "IguVXF7XKUg",
+      "title": "France Protests: Marseille Students Blockade School as Youth Protests Intensify | WION Shorts",
+      "channel": "WION",
+      "publishedAt": "2026-12-07T10:20:24Z",
+      "durationSeconds": 88,
+      "shortsHint": true,
       "verticalVerified": false
     },
     "climate": {
-      "id": "OMCXtOIoJoQ",
-      "title": "Cyclone Kaani: Sri Lanka Floods RIGHT NOW — 23,000 Affected #shorts #flood",
-      "channel": "ShockFrontEarth",
-      "publishedAt": "2026-12-09T18:51:42Z",
-      "durationSeconds": 51,
+      "id": "6Z3a582tH4Q",
+      "title": "Climate Crisis Pushes Somalia Deeper Into Devastating Crisis #Shorts",
+      "channel": "Nowly News",
+      "publishedAt": "2026-12-12T00:07:12Z",
+      "durationSeconds": 20,
       "shortsHint": true,
       "verticalVerified": false
     },
     "migration": {
-      "id": "TM3OtXLR24g",
-      "title": "Gaza Floods Hit 220,000 Displaced 🌊 🇵🇸",
-      "channel": "Planet Bulletin",
-      "publishedAt": "2026-12-10T16:30:36Z",
-      "durationSeconds": 31,
+      "id": "6TTqgiaesm4",
+      "title": "🇬🇧 UK Channel: 823 migrants cross in 13 boats, record day #Shorts",
+      "channel": "EUborderNews1",
+      "publishedAt": "2026-12-06T16:21:54Z",
+      "durationSeconds": 19,
       "shortsHint": true,
       "verticalVerified": false
     },
     "wealth": {
-      "id": "U1wyzUG7qvA",
-      "title": "Elon Musk vs Lewis Hamilton: Billionaire Hypocrisy Exposed? 😱💰 #Shorts #usa #uspolitics",
-      "channel": "US News Direct",
-      "publishedAt": "2026-12-09T05:40:20Z",
-      "durationSeconds": 8,
+      "id": "43f2VJZu710",
+      "title": "Billionaires Now Own $19.7 TRILLION! Why Are Ordinary People Still Struggling? 😳 #shorts",
+      "channel": "Trend Avenue TV",
+      "publishedAt": "2026-12-11T14:07:40Z",
+      "durationSeconds": 63,
       "shortsHint": true,
       "verticalVerified": false
     }
   },
   "alternatives": {
     "war": [
-      {
-        "id": "CK4m7n_vyHA",
-        "title": "300,000 Flee Yemen's New War: The Iran War's Hidden Front #shorts",
-        "channel": "Aura Briefing",
-        "publishedAt": "2026-11-02T14:12:55Z",
-        "durationSeconds": 58,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "D9pzNQHbH8E",
-        "title": "Gaza: Israeli Airstrike Hits Metal Foundry, Kills 3; Fire Erupts At Nearby Displaced Persons' Camp",
-        "channel": "India Today Global",
-        "publishedAt": "2026-11-11T04:45:18Z",
-        "durationSeconds": 65,
-        "shortsHint": false,
-        "verticalVerified": false
-      },
-      {
-        "id": "cwnHZjwmpug",
-        "title": "Gaza Before vs After War #Shorts #Gaza #History #FreePalestine",
-        "channel": "Historix Cyma",
-        "publishedAt": "2026-12-08T12:41:17Z",
-        "durationSeconds": 17,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "hYrhDpk6tm4",
-        "title": "100+ States Pledge War Rules—Will It Change Conflict? #war",
-        "channel": "Blomstra Insights",
-        "publishedAt": "2026-12-08T07:19:53Z",
-        "durationSeconds": 53,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "YeQ6lOXSdbc",
         "title": "All civilians must be protected in war, including aid workers and journalists. #Shorts",
@@ -102,16 +66,52 @@
         "durationSeconds": 11,
         "shortsHint": true,
         "verticalVerified": false
+      },
+      {
+        "id": "t_FCKl6rv1U",
+        "title": "The Ceasefire Just Broke | Thailand–Cambodia Border War #Shorts",
+        "channel": "Map Mysteries",
+        "publishedAt": "2026-12-08T15:04:28Z",
+        "durationSeconds": 61,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "x7f0btrw4h4",
+        "title": "F-16s Over Cambodia: Trump's 6-Week-Old Ceasefire Just Collapsed #Shorts",
+        "channel": "Daily News Shorts",
+        "publishedAt": "2026-12-09T17:17:42Z",
+        "durationSeconds": 56,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "gIR1AOfQxts",
+        "title": "The Rules of War Are a Lie",
+        "channel": "Breaking Story ",
+        "publishedAt": "2026-12-07T21:27:37Z",
+        "durationSeconds": 37,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "9nmMmDk_rrI",
+        "title": "Ukraine War Momentum Shifts as Peace Efforts Continue #shorts",
+        "channel": "GovWatch Official ",
+        "publishedAt": "2026-12-06T21:03:23Z",
+        "durationSeconds": 75,
+        "shortsHint": true,
+        "verticalVerified": false
       }
     ],
     "animals": [
       {
-        "id": "4libXg-hSWQ",
-        "title": "जागृति मिश्रा का डॉग शेल्टर तोड़ दिया! 😱 बेजुबान कुत्तों का क्या होगा? 💔 #Shorts",
-        "channel": "Maikal Zoryn",
-        "publishedAt": "2026-10-26T04:31:30Z",
-        "durationSeconds": 37,
-        "shortsHint": true,
+        "id": "W6NR2ELXQzs",
+        "title": "Puppy Found Alive in Dumpster — Bodycam Rescue",
+        "channel": "Viral States of America",
+        "publishedAt": "2026-11-26T06:31:01Z",
+        "durationSeconds": 50,
+        "shortsHint": false,
         "verticalVerified": false
       },
       {
@@ -133,6 +133,15 @@
         "verticalVerified": false
       },
       {
+        "id": "5ry4bLM5Wj4",
+        "title": "Zoe Rosenberg takes the stand in the Chicken Rescue Trial",
+        "channel": "Shaka Smith",
+        "publishedAt": "2026-11-23T20:17:48Z",
+        "durationSeconds": 62,
+        "shortsHint": false,
+        "verticalVerified": false
+      },
+      {
         "id": "fWZal1Hp740",
         "title": "116 Dogs Rescued in Georgia: Furkids Gives Them Hope #shorts",
         "channel": "WSB-TV",
@@ -140,106 +149,97 @@
         "durationSeconds": 48,
         "shortsHint": true,
         "verticalVerified": false
-      },
-      {
-        "id": "aZtyE2XmwaE",
-        "title": "Animal Rescue Corps calls for national animal abuse registry",
-        "channel": "WKRN News 2",
-        "publishedAt": "2026-11-16T12:47:52Z",
-        "durationSeconds": 112,
-        "shortsHint": false,
-        "verticalVerified": false
       }
     ],
     "protests": [
       {
-        "id": "oAe5i-sFLPU",
-        "title": "Water Cannon Fired at Young Protesters Outside Meta's Office",
-        "channel": "Maya Decodes – Today’s News",
-        "publishedAt": "2026-11-28T23:30:30Z",
-        "durationSeconds": 69,
-        "shortsHint": false,
-        "verticalVerified": false
-      },
-      {
-        "id": "OUziQ25y5yg",
-        "title": "大型项目审批压到一年，素里为何反对？",
-        "channel": "BurnabyHouse",
-        "publishedAt": "2026-11-13T23:41:25Z",
-        "durationSeconds": 55,
+        "id": "qgF_LO7AXbU",
+        "title": "Lebanese Army Fires Flares Over Beirut as Protests Intensify #shorts",
+        "channel": "New York Post",
+        "publishedAt": "2026-12-11T09:00:42Z",
+        "durationSeconds": 80,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "g-m3hbZRBFI",
-        "title": "\"MORE SCARED OF US THAN MICROSOFT\" - Anti-AI protest in Amsterdam | Global news",
-        "channel": "Valence News",
-        "publishedAt": "2026-11-07T15:54:50Z",
-        "durationSeconds": 37,
+        "id": "y-yZNA5UVnw",
+        "title": "Protests Escalate as Tear Gas Fills the Streets #shorts",
+        "channel": "Johnnyblue1tv",
+        "publishedAt": "2026-12-02T03:57:32Z",
+        "durationSeconds": 23,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "-uChzIAVRg8",
-        "title": "Hunger Strike At AI HQ: The Tech War Just Escalated!",
-        "channel": "RespawnReport",
-        "publishedAt": "2026-11-27T14:03:15Z",
-        "durationSeconds": 33,
-        "shortsHint": false,
+        "id": "4pQuI0t8g7o",
+        "title": "France Protests Escalate Into Street Clashes #shorts",
+        "channel": "Johnnyblue1tv",
+        "publishedAt": "2026-12-01T21:57:33Z",
+        "durationSeconds": 123,
+        "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "DTAhNGxXiNU",
-        "title": "Contested Election: Report Details Activists’ Protest Training #shorts",
-        "channel": "We the People Convention",
-        "publishedAt": "2026-10-29T14:23:47Z",
-        "durationSeconds": 58,
+        "id": "XBKWwh3J-2U",
+        "title": "2020 Protests: From Occupy Wall Street to Portland #shorts",
+        "channel": "Idaho 2A News",
+        "publishedAt": "2026-11-27T17:57:22Z",
+        "durationSeconds": 47,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "dXxx8JDFTkw",
+        "title": "Vizag Beach Road Protests: Data Centre Permissions | UPSC GS3 #Shorts",
+        "channel": "Daily News Teller English",
+        "publishedAt": "2026-11-22T18:16:33Z",
+        "durationSeconds": 35,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "climate": [
       {
-        "id": "URdMYsDBAco",
-        "title": "BREAKING: Cyclone Kaani Alert! Sri Lanka Floods & Maldives Brace for Storm || US1 TV #shorts",
-        "channel": "US1 Television Inc",
-        "publishedAt": "2026-12-09T18:25:24Z",
-        "durationSeconds": 42,
+        "id": "9QVX6chWHng",
+        "title": "FLASH FLOODS HIT PORTUGAL! How many displaced ? Dozens of Vehicles Swept | Climate Voice #shorts",
+        "channel": "Climate Voice ",
+        "publishedAt": "2026-12-07T05:30:32Z",
+        "durationSeconds": 15,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "vW1oSMCe4lo",
-        "title": "Paraguay Storm Disaster: 12 Dead, Asunción Without Power #shorts #storm",
-        "channel": "ShockFrontEarth",
-        "publishedAt": "2026-12-10T15:17:36Z",
-        "durationSeconds": 51,
+        "id": "_YWULV20E0k",
+        "title": "The Impact of Climate Change on Wildlife",
+        "channel": "Evidence Afterdark",
+        "publishedAt": "2026-12-10T16:24:04Z",
+        "durationSeconds": 31,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "D5J5EVrKN5s",
-        "title": "Category 3 Hurricane Hits Mexico! Powerful Storm Near Baja California 😱🌪️ #BreakingNews",
-        "channel": "Frontline Geooi",
-        "publishedAt": "2026-12-07T13:00:33Z",
-        "durationSeconds": 65,
+        "id": "Hb69FztnClo",
+        "title": "Just How Bad Is the Climate Crisis? #Shorts",
+        "channel": "Alex Roach",
+        "publishedAt": "2026-12-10T10:39:14Z",
+        "durationSeconds": 13,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "so8wBVuLEss",
-        "title": "Paraguay Storm Disaster 2026 | 12 Dead, Massive Damage | World News Today",
-        "channel": "MN Spotlight",
-        "publishedAt": "2026-12-10T13:59:34Z",
-        "durationSeconds": 44,
+        "id": "J1mUE19P5dE",
+        "title": "Pacific Northwest STORM: 3 Dangerous Threats Hit at Once! #shorts  #extremeweather #Storm #usweather",
+        "channel": "US Weather Brief",
+        "publishedAt": "2026-12-02T18:37:33Z",
+        "durationSeconds": 45,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "hLhlVHypOQY",
-        "title": "Sri Lanka Cyclone Kaani - 23,713 People Affected #Shorts",
+        "id": "83hIXMiWWDo",
+        "title": "British Columbia Floods - 333 MM Rain #Shorts",
         "channel": "Atlantic Weather Daily",
-        "publishedAt": "2026-12-09T17:06:48Z",
+        "publishedAt": "2026-12-11T19:13:27Z",
         "durationSeconds": 38,
         "shortsHint": true,
         "verticalVerified": false
@@ -247,52 +247,88 @@
     ],
     "migration": [
       {
-        "id": "8hC1pKOAIsA",
-        "title": "Gaza Floods: Displaced Families Struggle as Heavy Rain Hits Tent Camps #shorts",
-        "channel": "TehTimes Global ",
-        "publishedAt": "2026-12-03T22:54:51Z",
-        "durationSeconds": 30,
+        "id": "kAYyAXJPIZ0",
+        "title": "Migrants Fall Overboard 🚨#Mediterranean #Libya #Frontex #Shorts",
+        "channel": "Morning Press",
+        "publishedAt": "2026-12-09T12:00:22Z",
+        "durationSeconds": 99,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "Y1ajjjkwKKY",
-        "title": "Winter rains dramatically worsen conditions for displaced Palestinians in Gaza | DW News",
-        "channel": "DW News",
-        "publishedAt": "2026-12-04T18:00:29Z",
-        "durationSeconds": 71,
-        "shortsHint": false,
-        "verticalVerified": false
-      },
-      {
-        "id": "LfZrRECJRR8",
-        "title": "Heavy rains flood more than 70,000 tents in refugee camps across Gaza #Shorts",
-        "channel": "Livestock Press",
-        "publishedAt": "2026-11-07T21:58:39Z",
-        "durationSeconds": 17,
+        "id": "U2sU55E6sFg",
+        "title": "Ceuta Migrants: Spain Sends 400 Police, 17,016 Returned to Morocco #Shorts",
+        "channel": "The Daily Atlas ",
+        "publishedAt": "2026-12-02T17:00:29Z",
+        "durationSeconds": 20,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "AYJ5GNekjUY",
-        "title": "Second storm floods Gaza, putting thousands of displaced children at risk",
-        "channel": "Roya News English",
-        "publishedAt": "2026-12-03T05:07:19Z",
-        "durationSeconds": 120,
-        "shortsHint": false,
+        "id": "zB8JLoWI6g0",
+        "title": "They PROMISED Migrants Passage Into Poland",
+        "channel": "Cold Lemon",
+        "publishedAt": "2026-12-06T22:00:24Z",
+        "durationSeconds": 81,
+        "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "ADUchMQhg5Y",
-        "title": "UN warns millions displaced in Sudan risk losing shelter as aid funds run low #Shorts",
-        "channel": "360LiveNews - UK",
-        "publishedAt": "2026-11-06T23:45:26Z",
-        "durationSeconds": 16,
+        "id": "GS_273UZD5Q",
+        "title": "300 migrants forcent la frontière espagnole #shorts",
+        "channel": "L'Effet Papillon - Reportages internationaux",
+        "publishedAt": "2026-12-07T09:00:36Z",
+        "durationSeconds": 81,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "lUa6-p04sCY",
+        "title": "360 migrants found locked in a truck in central Mexico 🚚 #Shorts",
+        "channel": "Astrova News",
+        "publishedAt": "2026-12-01T21:08:04Z",
+        "durationSeconds": 29,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "wealth": [
+      {
+        "id": "1ixCaqRtLR4",
+        "title": "Billionaires Reach New Heights: What Does It Mean for Us? #Shorts",
+        "channel": "Global Brief",
+        "publishedAt": "2026-12-10T17:12:49Z",
+        "durationSeconds": 48,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "GXmNkB1eoPI",
+        "title": "The Secret Life of the People Who Own Your Future #power #wealth #shorts",
+        "channel": "Shadow Ranks Protocol",
+        "publishedAt": "2026-12-12T00:02:20Z",
+        "durationSeconds": 78,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "xM8dy4HyV60",
+        "title": "3,000 Billionaires vs Half the Planet on $8.30 a Day #shorts",
+        "channel": "abhihotshots",
+        "publishedAt": "2026-12-06T05:30:03Z",
+        "durationSeconds": 39,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "oRM1l7K27gk",
+        "title": "Billionaire Wealth: Is Hoarding Billions Unethical? #shorts",
+        "channel": "Goofyinsider31",
+        "publishedAt": "2026-12-04T06:01:29Z",
+        "durationSeconds": 99,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
       {
         "id": "u07TAe5hMS0",
         "title": "World's Billionaires Hit a Record: 3,302 and $19.7 Trillion #Shorts",
@@ -301,47 +337,12 @@
         "durationSeconds": 55,
         "shortsHint": true,
         "verticalVerified": false
-      },
-      {
-        "id": "FCOvQYJG6ZM",
-        "title": "World billionaire count hits record 3,302, driven by AI boom",
-        "channel": "Trendova",
-        "publishedAt": "2026-12-04T18:52:41Z",
-        "durationSeconds": 32,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "pNAsKhnhv7w",
-        "title": "World billionaire count hits 3,302 — a record high driven by AI boom",
-        "channel": "Trendova",
-        "publishedAt": "2026-12-04T09:50:47Z",
-        "durationSeconds": 32,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "Z8kZoPOOom0",
-        "title": "UBS Report: 3,300 Billionaires Reach $19.7 Trillion | UPSC GS3 #Shorts",
-        "channel": "Daily News Teller English",
-        "publishedAt": "2026-12-03T18:43:32Z",
-        "durationSeconds": 60,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "IAsT4iCMyh8",
-        "title": "Trump, Elon Musk & Lewis Hamilton Clash Over Billionaire Wealth! 🚨🔥 #usa #usashorts #usapolitics",
-        "channel": "US News Direct",
-        "publishedAt": "2026-12-08T05:52:48Z",
-        "durationSeconds": 8,
-        "shortsHint": false,
-        "verticalVerified": false
       }
     ]
   },
   "recentlyShown": {
     "war": [
+      "hYrhDpk6tm4",
       "p1plAnVsyWQ",
       "cwnHZjwmpug",
       "D9pzNQHbH8E",
@@ -365,10 +366,10 @@
       "lakVIl43eUw",
       "rygr-VeyelE",
       "0wjP5z35VNQ",
-      "em0uN-nzqJo",
-      "qs_oHW9hrsE"
+      "em0uN-nzqJo"
     ],
     "animals": [
+      "ox3p3-8T9jI",
       "5ry4bLM5Wj4",
       "7bukMw_LdWo",
       "MekZ-s-Qm7g",
@@ -393,6 +394,7 @@
       "ZIs_ho8kFtI"
     ],
     "protests": [
+      "IguVXF7XKUg",
       "2XSLqHD2iJA",
       "h8gNN0NZWV8",
       "BpBW5zRXlvA",
@@ -416,10 +418,10 @@
       "jL3rYXvZ4CU",
       "G-r8A_sKtZQ",
       "IocvhXjgMaw",
-      "jR3-BaOnRTU",
-      "EK-ir2fo15I"
+      "jR3-BaOnRTU"
     ],
     "climate": [
+      "6Z3a582tH4Q",
       "OMCXtOIoJoQ",
       "o-PJhg75YX8",
       "BJKnvJbt9cU",
@@ -443,10 +445,10 @@
       "zRznqSwmNAY",
       "5GsZRvgU_4I",
       "gVjS_qL_w7w",
-      "_HqIMvxzYX8",
-      "w5L1diisXeg"
+      "_HqIMvxzYX8"
     ],
     "migration": [
+      "6TTqgiaesm4",
       "TM3OtXLR24g",
       "0-GvjemqZpA",
       "-GrBrU7NASM",
@@ -470,10 +472,10 @@
       "qWx9ITlX6dc",
       "ubXWZCTXoWw",
       "JXyIxlj8kO8",
-      "Cek9CkpNBtA",
-      "fX-1YD0tXt8"
+      "Cek9CkpNBtA"
     ],
     "wealth": [
+      "43f2VJZu710",
       "U1wyzUG7qvA",
       "SjaGkE8ITCs",
       "bm1MlN0-EWk",
@@ -497,17 +499,16 @@
       "RBjjbdwD0_E",
       "zI6U9zAmcFg",
       "gl7MFlcW-eA",
-      "8lJqMCkiHJo",
-      "jOs4rf0wUrM"
+      "8lJqMCkiHJo"
     ]
   },
   "lastChangedAt": {
-    "war": "2026-12-11T00:20:41.039684+00:00",
-    "animals": "2026-12-09T22:33:18.409074+00:00",
-    "protests": "2026-12-11T00:20:41.039684+00:00",
-    "climate": "2026-12-11T00:20:41.039684+00:00",
-    "migration": "2026-12-11T00:20:41.039684+00:00",
-    "wealth": "2026-12-09T22:33:18.409074+00:00"
+    "war": "2026-12-12T00:37:13.196746+00:00",
+    "animals": "2026-12-12T00:37:13.196746+00:00",
+    "protests": "2026-12-12T00:37:13.196746+00:00",
+    "climate": "2026-12-12T00:37:13.196746+00:00",
+    "migration": "2026-12-12T00:37:13.196746+00:00",
+    "wealth": "2026-12-12T00:37:13.196746+00:00"
   },
   "blockedIds": {},
   "formatPolicy": "shorts-preferred-unverified",
