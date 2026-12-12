@@ -1,72 +1,63 @@
 {
-  "updatedAt": "2026-12-12T00:37:13.196746+00:00",
+  "updatedAt": "2026-12-12T23:11:53.354843+00:00",
   "videos": {
     "war": {
-      "id": "hYrhDpk6tm4",
-      "title": "100+ States Pledge War Rules—Will It Change Conflict? #war",
-      "channel": "Blomstra Insights",
-      "publishedAt": "2026-12-08T07:19:53Z",
-      "durationSeconds": 53,
+      "id": "YeQ6lOXSdbc",
+      "title": "All civilians must be protected in war, including aid workers and journalists. #Shorts",
+      "channel": "Pillar News",
+      "publishedAt": "2026-12-09T16:38:09Z",
+      "durationSeconds": 11,
       "shortsHint": true,
       "verticalVerified": false
     },
     "animals": {
-      "id": "ox3p3-8T9jI",
-      "title": "Cops Find Dog Neglected, Owner Facing Charges (Part 2 of 2)",
-      "channel": "Open Docket - True Crime",
-      "publishedAt": "2026-12-05T20:34:32Z",
-      "durationSeconds": 109,
-      "shortsHint": true,
+      "id": "W6NR2ELXQzs",
+      "title": "Puppy Found Alive in Dumpster — Bodycam Rescue",
+      "channel": "Viral States of America",
+      "publishedAt": "2026-11-26T06:31:01Z",
+      "durationSeconds": 50,
+      "shortsHint": false,
       "verticalVerified": false
     },
     "protests": {
-      "id": "IguVXF7XKUg",
-      "title": "France Protests: Marseille Students Blockade School as Youth Protests Intensify | WION Shorts",
-      "channel": "WION",
-      "publishedAt": "2026-12-07T10:20:24Z",
-      "durationSeconds": 88,
+      "id": "5q-7FOekAuk",
+      "title": "Netanyahu Calls Rally Against Eisenkot | Israel & Gaza Ep. 9 #Shorts",
+      "channel": "World in 40",
+      "publishedAt": "2026-12-12T14:00:34Z",
+      "durationSeconds": 43,
       "shortsHint": true,
       "verticalVerified": false
     },
     "climate": {
-      "id": "6Z3a582tH4Q",
-      "title": "Climate Crisis Pushes Somalia Deeper Into Devastating Crisis #Shorts",
-      "channel": "Nowly News",
-      "publishedAt": "2026-12-12T00:07:12Z",
-      "durationSeconds": 20,
+      "id": "9QVX6chWHng",
+      "title": "FLASH FLOODS HIT PORTUGAL! How many displaced ? Dozens of Vehicles Swept | Climate Voice #shorts",
+      "channel": "Climate Voice ",
+      "publishedAt": "2026-12-07T05:30:32Z",
+      "durationSeconds": 15,
       "shortsHint": true,
       "verticalVerified": false
     },
     "migration": {
-      "id": "6TTqgiaesm4",
-      "title": "🇬🇧 UK Channel: 823 migrants cross in 13 boats, record day #Shorts",
-      "channel": "EUborderNews1",
-      "publishedAt": "2026-12-06T16:21:54Z",
-      "durationSeconds": 19,
+      "id": "kAYyAXJPIZ0",
+      "title": "Migrants Fall Overboard 🚨#Mediterranean #Libya #Frontex #Shorts",
+      "channel": "Morning Press",
+      "publishedAt": "2026-12-09T12:00:22Z",
+      "durationSeconds": 99,
       "shortsHint": true,
       "verticalVerified": false
     },
     "wealth": {
-      "id": "43f2VJZu710",
-      "title": "Billionaires Now Own $19.7 TRILLION! Why Are Ordinary People Still Struggling? 😳 #shorts",
-      "channel": "Trend Avenue TV",
-      "publishedAt": "2026-12-11T14:07:40Z",
-      "durationSeconds": 63,
+      "id": "1ixCaqRtLR4",
+      "title": "Billionaires Reach New Heights: What Does It Mean for Us? #Shorts",
+      "channel": "Global Brief",
+      "publishedAt": "2026-12-10T17:12:49Z",
+      "durationSeconds": 48,
       "shortsHint": true,
       "verticalVerified": false
     }
   },
   "alternatives": {
     "war": [
-      {
-        "id": "YeQ6lOXSdbc",
-        "title": "All civilians must be protected in war, including aid workers and journalists. #Shorts",
-        "channel": "Pillar News",
-        "publishedAt": "2026-12-09T16:38:09Z",
-        "durationSeconds": 11,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "t_FCKl6rv1U",
         "title": "The Ceasefire Just Broke | Thailand–Cambodia Border War #Shorts",
@@ -77,11 +68,11 @@
         "verticalVerified": false
       },
       {
-        "id": "x7f0btrw4h4",
-        "title": "F-16s Over Cambodia: Trump's 6-Week-Old Ceasefire Just Collapsed #Shorts",
-        "channel": "Daily News Shorts",
-        "publishedAt": "2026-12-09T17:17:42Z",
-        "durationSeconds": 56,
+        "id": "HFrTnXJ5Wfw",
+        "title": "Myanmar: air strikes, Iranian fuel and a 5-year civil war #Shorts",
+        "channel": "The Briefing Map",
+        "publishedAt": "2026-12-12T11:16:30Z",
+        "durationSeconds": 52,
         "shortsHint": true,
         "verticalVerified": false
       },
@@ -102,16 +93,25 @@
         "durationSeconds": 75,
         "shortsHint": true,
         "verticalVerified": false
+      },
+      {
+        "id": "8HMh6ps8cTA",
+        "title": "António Guterres: The Law Must Limit War, Not Justify Destruction | #Shorts",
+        "channel": "Humanity in War",
+        "publishedAt": "2026-12-09T14:24:39Z",
+        "durationSeconds": 101,
+        "shortsHint": true,
+        "verticalVerified": false
       }
     ],
     "animals": [
       {
-        "id": "W6NR2ELXQzs",
-        "title": "Puppy Found Alive in Dumpster — Bodycam Rescue",
-        "channel": "Viral States of America",
-        "publishedAt": "2026-11-26T06:31:01Z",
-        "durationSeconds": 50,
-        "shortsHint": false,
+        "id": "ox3p3-8T9jI",
+        "title": "Cops Find Dog Neglected, Owner Facing Charges (Part 2 of 2)",
+        "channel": "Open Docket - True Crime",
+        "publishedAt": "2026-12-05T20:34:32Z",
+        "durationSeconds": 109,
+        "shortsHint": true,
         "verticalVerified": false
       },
       {
@@ -162,6 +162,15 @@
         "verticalVerified": false
       },
       {
+        "id": "8SIMarXIxVI",
+        "title": "French Students Rally for Better Education as Protests Spread Across France #france",
+        "channel": "Septentrianews_Today",
+        "publishedAt": "2026-11-26T17:51:58Z",
+        "durationSeconds": 12,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
         "id": "y-yZNA5UVnw",
         "title": "Protests Escalate as Tear Gas Fills the Streets #shorts",
         "channel": "Johnnyblue1tv",
@@ -187,27 +196,9 @@
         "durationSeconds": 47,
         "shortsHint": true,
         "verticalVerified": false
-      },
-      {
-        "id": "dXxx8JDFTkw",
-        "title": "Vizag Beach Road Protests: Data Centre Permissions | UPSC GS3 #Shorts",
-        "channel": "Daily News Teller English",
-        "publishedAt": "2026-11-22T18:16:33Z",
-        "durationSeconds": 35,
-        "shortsHint": true,
-        "verticalVerified": false
       }
     ],
     "climate": [
-      {
-        "id": "9QVX6chWHng",
-        "title": "FLASH FLOODS HIT PORTUGAL! How many displaced ? Dozens of Vehicles Swept | Climate Voice #shorts",
-        "channel": "Climate Voice ",
-        "publishedAt": "2026-12-07T05:30:32Z",
-        "durationSeconds": 15,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "_YWULV20E0k",
         "title": "The Impact of Climate Change on Wildlife",
@@ -223,6 +214,15 @@
         "channel": "Alex Roach",
         "publishedAt": "2026-12-10T10:39:14Z",
         "durationSeconds": 13,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "-alpPW-RNY0",
+        "title": "Powerful Winter Storm Triggers Severe Flooding in Mexico #mexico #shorts #reels #viral",
+        "channel": "Express 24-7",
+        "publishedAt": "2026-12-04T07:22:33Z",
+        "durationSeconds": 40,
         "shortsHint": true,
         "verticalVerified": false
       },
@@ -246,15 +246,6 @@
       }
     ],
     "migration": [
-      {
-        "id": "kAYyAXJPIZ0",
-        "title": "Migrants Fall Overboard 🚨#Mediterranean #Libya #Frontex #Shorts",
-        "channel": "Morning Press",
-        "publishedAt": "2026-12-09T12:00:22Z",
-        "durationSeconds": 99,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "U2sU55E6sFg",
         "title": "Ceuta Migrants: Spain Sends 400 Police, 17,016 Returned to Morocco #Shorts",
@@ -290,18 +281,18 @@
         "durationSeconds": 29,
         "shortsHint": true,
         "verticalVerified": false
+      },
+      {
+        "id": "TbQxUwulsFc",
+        "title": "Migrants caravan in Mexico walks towards US border | AJ #shorts",
+        "channel": "Al Jazeera English",
+        "publishedAt": "2026-11-21T11:04:08Z",
+        "durationSeconds": 112,
+        "shortsHint": true,
+        "verticalVerified": false
       }
     ],
     "wealth": [
-      {
-        "id": "1ixCaqRtLR4",
-        "title": "Billionaires Reach New Heights: What Does It Mean for Us? #Shorts",
-        "channel": "Global Brief",
-        "publishedAt": "2026-12-10T17:12:49Z",
-        "durationSeconds": 48,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "GXmNkB1eoPI",
         "title": "The Secret Life of the People Who Own Your Future #power #wealth #shorts",
@@ -337,11 +328,21 @@
         "durationSeconds": 55,
         "shortsHint": true,
         "verticalVerified": false
+      },
+      {
+        "id": "FCOvQYJG6ZM",
+        "title": "World billionaire count hits record 3,302, driven by AI boom",
+        "channel": "Trendova",
+        "publishedAt": "2026-12-04T18:52:41Z",
+        "durationSeconds": 32,
+        "shortsHint": true,
+        "verticalVerified": false
       }
     ]
   },
   "recentlyShown": {
     "war": [
+      "YeQ6lOXSdbc",
       "hYrhDpk6tm4",
       "p1plAnVsyWQ",
       "cwnHZjwmpug",
@@ -365,10 +366,10 @@
       "a7OpGg6Dv1k",
       "lakVIl43eUw",
       "rygr-VeyelE",
-      "0wjP5z35VNQ",
-      "em0uN-nzqJo"
+      "0wjP5z35VNQ"
     ],
     "animals": [
+      "W6NR2ELXQzs",
       "ox3p3-8T9jI",
       "5ry4bLM5Wj4",
       "7bukMw_LdWo",
@@ -394,6 +395,7 @@
       "ZIs_ho8kFtI"
     ],
     "protests": [
+      "5q-7FOekAuk",
       "IguVXF7XKUg",
       "2XSLqHD2iJA",
       "h8gNN0NZWV8",
@@ -417,10 +419,10 @@
       "yo-NYUUptaM",
       "jL3rYXvZ4CU",
       "G-r8A_sKtZQ",
-      "IocvhXjgMaw",
-      "jR3-BaOnRTU"
+      "IocvhXjgMaw"
     ],
     "climate": [
+      "9QVX6chWHng",
       "6Z3a582tH4Q",
       "OMCXtOIoJoQ",
       "o-PJhg75YX8",
@@ -444,10 +446,10 @@
       "bMKuFggVTgY",
       "zRznqSwmNAY",
       "5GsZRvgU_4I",
-      "gVjS_qL_w7w",
-      "_HqIMvxzYX8"
+      "gVjS_qL_w7w"
     ],
     "migration": [
+      "kAYyAXJPIZ0",
       "6TTqgiaesm4",
       "TM3OtXLR24g",
       "0-GvjemqZpA",
@@ -471,10 +473,10 @@
       "L_l0ej_25nA",
       "qWx9ITlX6dc",
       "ubXWZCTXoWw",
-      "JXyIxlj8kO8",
-      "Cek9CkpNBtA"
+      "JXyIxlj8kO8"
     ],
     "wealth": [
+      "1ixCaqRtLR4",
       "43f2VJZu710",
       "U1wyzUG7qvA",
       "SjaGkE8ITCs",
@@ -498,17 +500,16 @@
       "nUu-wxfgFXU",
       "RBjjbdwD0_E",
       "zI6U9zAmcFg",
-      "gl7MFlcW-eA",
-      "8lJqMCkiHJo"
+      "gl7MFlcW-eA"
     ]
   },
   "lastChangedAt": {
-    "war": "2026-12-12T00:37:13.196746+00:00",
-    "animals": "2026-12-12T00:37:13.196746+00:00",
-    "protests": "2026-12-12T00:37:13.196746+00:00",
-    "climate": "2026-12-12T00:37:13.196746+00:00",
-    "migration": "2026-12-12T00:37:13.196746+00:00",
-    "wealth": "2026-12-12T00:37:13.196746+00:00"
+    "war": "2026-12-12T23:11:53.354843+00:00",
+    "animals": "2026-12-12T23:11:53.354843+00:00",
+    "protests": "2026-12-12T23:11:53.354843+00:00",
+    "climate": "2026-12-12T23:11:53.354843+00:00",
+    "migration": "2026-12-12T23:11:53.354843+00:00",
+    "wealth": "2026-12-12T23:11:53.354843+00:00"
   },
   "blockedIds": {},
   "formatPolicy": "shorts-preferred-unverified",
