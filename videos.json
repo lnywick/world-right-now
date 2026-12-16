@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-16T02:59:28.746245+00:00",
+  "updatedAt": "2026-12-16T18:05:25.906429+00:00",
   "videos": {
     "war": {
-      "id": "yeXJ3MzCL4A",
-      "title": "World at War: Six Fronts in the News Today#WorldNews #War #Ukraine #Gaza #Yemen #shortsvideo",
-      "channel": "Meridian Report",
-      "publishedAt": "2026-12-14T15:11:03Z",
-      "durationSeconds": 113,
+      "id": "cS21qgiEygY",
+      "title": "THE WORLD TODAY: WAR NEWS - Dec 15, 2026 #shorts",
+      "channel": "World News Now 26",
+      "publishedAt": "2026-12-15T19:04:08Z",
+      "durationSeconds": 125,
       "shortsHint": true,
       "verticalVerified": false
     },
     "animals": {
-      "id": "eAZf2MjHAMw",
-      "title": "UK Pig Farming: The Shocking Truth About CO₂ Stunning #shorts",
-      "channel": "The Tallest Munchkin",
-      "publishedAt": "2026-12-09T17:03:34Z",
-      "durationSeconds": 38,
+      "id": "iyTClodDQ7k",
+      "title": "Why the Meat Industry Doesn’t Show You Slaughterhouses | Gary Yourofsky #Shorts",
+      "channel": "I Choose Health Podcast",
+      "publishedAt": "2026-12-08T01:14:11Z",
+      "durationSeconds": 61,
       "shortsHint": true,
       "verticalVerified": false
     },
     "protests": {
-      "id": "0dSo2WYxoE0",
-      "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot | AJ #shorts",
-      "channel": "Al Jazeera English",
-      "publishedAt": "2026-12-13T02:50:08Z",
-      "durationSeconds": 68,
+      "id": "ykpAQRtaEQ8",
+      "title": "Netanyahu Rally Riot: 30 Arrested | Israel & Gaza Ep. 10 #Shorts",
+      "channel": "World in 40",
+      "publishedAt": "2026-12-13T14:00:33Z",
+      "durationSeconds": 45,
       "shortsHint": true,
       "verticalVerified": false
     },
@@ -38,35 +38,26 @@
       "verticalVerified": false
     },
     "migration": {
-      "id": "qyX1k05NNGs",
-      "title": "340,000 Fled Since Yemen's War Restarted ⚠️ #explained #shorts #yemen #displacement #refugees #aids",
-      "channel": "𝓢𝓪𝓵𝓿𝓲𝓪",
-      "publishedAt": "2026-12-14T18:13:34Z",
-      "durationSeconds": 60,
+      "id": "qWx9ITlX6dc",
+      "title": "3,300+ migrants reach tiny El Hierro island: emergency declared #Shorts #youtubeshorts #dailynews",
+      "channel": "Glasswork Legends",
+      "publishedAt": "2026-11-16T14:18:02Z",
+      "durationSeconds": 31,
       "shortsHint": true,
       "verticalVerified": false
     },
     "wealth": {
-      "id": "Qgu91501CvA",
-      "title": "3 ways to close India's rich-poor gap",
-      "channel": "Garry SitRep",
-      "publishedAt": "2026-12-14T13:46:36Z",
-      "durationSeconds": 27,
+      "id": "3PV1BY_0B5U",
+      "title": "NYC Mayor Mamdani Wants Higher Taxes on the Rich! 💰 #Mamdani #NYC #Shorts",
+      "channel": "Studio One",
+      "publishedAt": "2026-12-10T08:02:27Z",
+      "durationSeconds": 44,
       "shortsHint": true,
       "verticalVerified": false
     }
   },
   "alternatives": {
     "war": [
-      {
-        "id": "cS21qgiEygY",
-        "title": "THE WORLD TODAY: WAR NEWS - Dec 15, 2026 #shorts",
-        "channel": "World News Now 26",
-        "publishedAt": "2026-12-15T19:04:08Z",
-        "durationSeconds": 125,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "UgR-fR4La98",
         "title": "Space Force's Orbital War Plan REVEALED #Shorts",
@@ -102,18 +93,18 @@
         "durationSeconds": 51,
         "shortsHint": true,
         "verticalVerified": false
+      },
+      {
+        "id": "Csm5Vlt6i5k",
+        "title": "Ukraine Starlink Hack? NATO Seeks Alternatives #Shorts",
+        "channel": "Modern Conflicts",
+        "publishedAt": "2026-12-09T01:04:29Z",
+        "durationSeconds": 48,
+        "shortsHint": true,
+        "verticalVerified": false
       }
     ],
     "animals": [
-      {
-        "id": "iyTClodDQ7k",
-        "title": "Why the Meat Industry Doesn’t Show You Slaughterhouses | Gary Yourofsky #Shorts",
-        "channel": "I Choose Health Podcast",
-        "publishedAt": "2026-12-08T01:14:11Z",
-        "durationSeconds": 61,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "NFdYkj6jqMU",
         "title": "How Does a Dairy Farm Milk Cows Every Day? #shorts",
@@ -149,18 +140,18 @@
         "durationSeconds": 66,
         "shortsHint": true,
         "verticalVerified": false
+      },
+      {
+        "id": "o0pMt3rfaZQ",
+        "title": "Do Animals Suffer Like Children? #animals #factoryfarming #pork #pig #vegan #animalwelfare",
+        "channel": "Jake Aston",
+        "publishedAt": "2026-11-22T10:19:18Z",
+        "durationSeconds": 48,
+        "shortsHint": false,
+        "verticalVerified": false
       }
     ],
     "protests": [
-      {
-        "id": "ykpAQRtaEQ8",
-        "title": "Netanyahu Rally Riot: 30 Arrested | Israel & Gaza Ep. 10 #Shorts",
-        "channel": "World in 40",
-        "publishedAt": "2026-12-13T14:00:33Z",
-        "durationSeconds": 45,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "h_nBj7voEGM",
         "title": "Chaos as Counter-Protester Attacks Truck in Far-Right Jake Lang’s Anti-Islam Rally #shorts",
@@ -180,20 +171,29 @@
         "verticalVerified": false
       },
       {
-        "id": "NSgpX_N4tmA",
-        "title": "Rival Protests Erupt in Tel Aviv Over New Government #shorts",
-        "channel": "News Happening Now",
-        "publishedAt": "2026-12-13T08:12:45Z",
-        "durationSeconds": 39,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
         "id": "cuWBeiA3y-Q",
         "title": "Tel Aviv Protest Turns Violent; Netanyahu Vows ‘Just Begun’ #Shorts",
         "channel": "Daily News US",
         "publishedAt": "2026-12-15T13:00:30Z",
         "durationSeconds": 89,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "FVkZygQ59eg",
+        "title": "Milwaukee Counter-Rally Turns Chaotic as Truck Hits Officer #shorts",
+        "channel": "The COC News",
+        "publishedAt": "2026-12-14T10:42:35Z",
+        "durationSeconds": 173,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "lAwX3lKVTPE",
+        "title": "Akali Dal-BJP Rally के खिलाफ किसानों का प्रदर्शन! Moga में PM की रैली का विरोध! #shorts",
+        "channel": "Satya Hindi सत्य हिन्दी",
+        "publishedAt": "2026-12-08T10:30:24Z",
+        "durationSeconds": 57,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -247,15 +247,6 @@
     ],
     "migration": [
       {
-        "id": "jUcKT2btXNk",
-        "title": "Angelina Jolie in india for refugees",
-        "channel": "Snip Hub",
-        "publishedAt": "2026-12-14T09:30:32Z",
-        "durationSeconds": 105,
-        "shortsHint": false,
-        "verticalVerified": false
-      },
-      {
         "id": "Cek9CkpNBtA",
         "title": "117.8 Million Forcibly Displaced in 2025 | First Fall in a Decade #Shorts",
         "channel": "The Global Report TV",
@@ -274,11 +265,11 @@
         "verticalVerified": false
       },
       {
-        "id": "MkgZsXTQWA4",
-        "title": "Oleshky Return: Refugees & Aid After Ceasefire #shorts",
-        "channel": "News360",
-        "publishedAt": "2026-11-01T13:40:57Z",
-        "durationSeconds": 12,
+        "id": "qyX1k05NNGs",
+        "title": "340,000 Fled Since Yemen's War Restarted ⚠️ #explained #shorts #yemen #displacement #refugees #aids",
+        "channel": "𝓢𝓪𝓵𝓿𝓲𝓪",
+        "publishedAt": "2026-12-14T18:13:34Z",
+        "durationSeconds": 60,
         "shortsHint": true,
         "verticalVerified": false
       },
@@ -290,18 +281,18 @@
         "durationSeconds": 123,
         "shortsHint": false,
         "verticalVerified": false
+      },
+      {
+        "id": "bBjhsrCc4zo",
+        "title": "ICJ Rohingya Ruling & India Refugee Policy Analysis | UPSC GS2 #Shorts",
+        "channel": "Daily News Teller English",
+        "publishedAt": "2026-11-20T23:08:16Z",
+        "durationSeconds": 34,
+        "shortsHint": true,
+        "verticalVerified": false
       }
     ],
     "wealth": [
-      {
-        "id": "3PV1BY_0B5U",
-        "title": "NYC Mayor Mamdani Wants Higher Taxes on the Rich! 💰 #Mamdani #NYC #Shorts",
-        "channel": "Studio One",
-        "publishedAt": "2026-12-10T08:02:27Z",
-        "durationSeconds": 44,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
       {
         "id": "Up4JTNmRlN0",
         "title": "Oil Rich, People Poor! #EquatorialGuinea#AfricanCountries#WorldGeography#OilWealth#Shorts",
@@ -337,11 +328,21 @@
         "durationSeconds": 35,
         "shortsHint": false,
         "verticalVerified": false
+      },
+      {
+        "id": "Qgu91501CvA",
+        "title": "3 ways to close India's rich-poor gap",
+        "channel": "Garry SitRep",
+        "publishedAt": "2026-12-14T13:46:36Z",
+        "durationSeconds": 27,
+        "shortsHint": true,
+        "verticalVerified": false
       }
     ]
   },
   "recentlyShown": {
     "war": [
+      "cS21qgiEygY",
       "yeXJ3MzCL4A",
       "oO5A9O72hjg",
       "cLRG3J1p0js",
@@ -365,10 +366,10 @@
       "Yrm_6s89rS4",
       "dbeeoSUyCwk",
       "I3R-wmDhDrE",
-      "7DKgg0PTEk8",
-      "a7OpGg6Dv1k"
+      "7DKgg0PTEk8"
     ],
     "animals": [
+      "iyTClodDQ7k",
       "eAZf2MjHAMw",
       "OB7AKuPq0QU",
       "cLwDJe5l8N4",
@@ -392,10 +393,10 @@
       "MzmlSlA-PMw",
       "sBfDmmHRhps",
       "XXDauf3AXpc",
-      "SWBAAcfgfnQ",
-      "s7bJMizvB6s"
+      "SWBAAcfgfnQ"
     ],
     "protests": [
+      "ykpAQRtaEQ8",
       "0dSo2WYxoE0",
       "qgF_LO7AXbU",
       "Hqi9E24-bMQ",
@@ -419,8 +420,7 @@
       "fJKq_CIevL4",
       "W2AoljvKT_8",
       "mIvycGa_jWg",
-      "3EIbYQBnZVM",
-      "yo-NYUUptaM"
+      "3EIbYQBnZVM"
     ],
     "climate": [
       "Hb69FztnClo",
@@ -450,6 +450,7 @@
       "zRznqSwmNAY"
     ],
     "migration": [
+      "qWx9ITlX6dc",
       "qyX1k05NNGs",
       "NpxbW1cuNoc",
       "fwUyNiYqdAU",
@@ -473,10 +474,10 @@
       "YGndH8yRHo0",
       "RoTTu78ToLs",
       "bBjhsrCc4zo",
-      "6wzQNLlgTDM",
-      "L_l0ej_25nA"
+      "6wzQNLlgTDM"
     ],
     "wealth": [
+      "3PV1BY_0B5U",
       "Qgu91501CvA",
       "cYyAa7TA3yQ",
       "PJDNrzrOK-Y",
@@ -500,17 +501,16 @@
       "Mvkzgkrpgao",
       "ux4ouD4Dbnw",
       "LjugsMv-5zE",
-      "8uGMCnPwhqg",
-      "nUu-wxfgFXU"
+      "8uGMCnPwhqg"
     ]
   },
   "lastChangedAt": {
-    "war": "2026-12-16T02:59:28.746245+00:00",
-    "animals": "2026-12-16T02:59:28.746245+00:00",
-    "protests": "2026-12-16T02:59:28.746245+00:00",
+    "war": "2026-12-16T18:05:25.906429+00:00",
+    "animals": "2026-12-16T18:05:25.906429+00:00",
+    "protests": "2026-12-16T18:05:25.906429+00:00",
     "climate": "2026-12-16T02:59:28.746245+00:00",
-    "migration": "2026-12-16T02:59:28.746245+00:00",
-    "wealth": "2026-12-16T02:59:28.746245+00:00"
+    "migration": "2026-12-16T18:05:25.906429+00:00",
+    "wealth": "2026-12-16T18:05:25.906429+00:00"
   },
   "blockedIds": {},
   "formatPolicy": "shorts-preferred-unverified",
