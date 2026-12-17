@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T18:05:25.906429+00:00",
+  "updatedAt": "2026-12-17T14:27:46.447529+00:00",
   "videos": {
     "war": {
-      "id": "cS21qgiEygY",
-      "title": "THE WORLD TODAY: WAR NEWS - Dec 15, 2026 #shorts",
-      "channel": "World News Now 26",
-      "publishedAt": "2026-12-15T19:04:08Z",
-      "durationSeconds": 125,
-      "shortsHint": true,
+      "id": "D9pzNQHbH8E",
+      "title": "Gaza: Israeli Airstrike Hits Metal Foundry, Kills 3; Fire Erupts At Nearby Displaced Persons' Camp",
+      "channel": "India Today Global",
+      "publishedAt": "2026-11-11T04:45:18Z",
+      "durationSeconds": 65,
+      "shortsHint": false,
       "verticalVerified": false
     },
     "animals": {
@@ -20,29 +20,29 @@
       "verticalVerified": false
     },
     "protests": {
-      "id": "ykpAQRtaEQ8",
-      "title": "Netanyahu Rally Riot: 30 Arrested | Israel & Gaza Ep. 10 #Shorts",
-      "channel": "World in 40",
-      "publishedAt": "2026-12-13T14:00:33Z",
-      "durationSeconds": 45,
+      "id": "SFC-o5Ij_gw",
+      "title": "Gorkhaland activist on 15-day hunger strike calls indefinite | UPSC GS2 #Shorts",
+      "channel": "Daily News Teller English",
+      "publishedAt": "2026-12-16T06:53:32Z",
+      "durationSeconds": 56,
       "shortsHint": true,
       "verticalVerified": false
     },
     "climate": {
-      "id": "Hb69FztnClo",
-      "title": "Just How Bad Is the Climate Crisis? #Shorts",
-      "channel": "Alex Roach",
-      "publishedAt": "2026-12-10T10:39:14Z",
-      "durationSeconds": 13,
+      "id": "u04pz2PEKvI",
+      "title": "Rio Streets Flood as Storm Hits Hard 🇧🇷",
+      "channel": "Planet Bulletin",
+      "publishedAt": "2026-12-16T15:30:26Z",
+      "durationSeconds": 27,
       "shortsHint": true,
       "verticalVerified": false
     },
     "migration": {
-      "id": "qWx9ITlX6dc",
-      "title": "3,300+ migrants reach tiny El Hierro island: emergency declared #Shorts #youtubeshorts #dailynews",
-      "channel": "Glasswork Legends",
-      "publishedAt": "2026-11-16T14:18:02Z",
-      "durationSeconds": 31,
+      "id": "PoLr7agSIU0",
+      "title": "ITURI: 18 KILLED, FIGHTING INSIDE MSF POST IN CAMP OF 76,000 #Shorts",
+      "channel": "Isanzure Universe",
+      "publishedAt": "2026-12-14T00:34:05Z",
+      "durationSeconds": 172,
       "shortsHint": true,
       "verticalVerified": false
     },
@@ -58,6 +58,15 @@
   },
   "alternatives": {
     "war": [
+      {
+        "id": "cS21qgiEygY",
+        "title": "THE WORLD TODAY: WAR NEWS - Dec 15, 2026 #shorts",
+        "channel": "World News Now 26",
+        "publishedAt": "2026-12-15T19:04:08Z",
+        "durationSeconds": 125,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
       {
         "id": "UgR-fR4La98",
         "title": "Space Force's Orbital War Plan REVEALED #Shorts",
@@ -91,15 +100,6 @@
         "channel": "Modern Conflicts",
         "publishedAt": "2026-12-15T03:11:36Z",
         "durationSeconds": 51,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "Csm5Vlt6i5k",
-        "title": "Ukraine Starlink Hack? NATO Seeks Alternatives #Shorts",
-        "channel": "Modern Conflicts",
-        "publishedAt": "2026-12-09T01:04:29Z",
-        "durationSeconds": 48,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -153,99 +153,117 @@
     ],
     "protests": [
       {
-        "id": "h_nBj7voEGM",
-        "title": "Chaos as Counter-Protester Attacks Truck in Far-Right Jake Lang’s Anti-Islam Rally #shorts",
-        "channel": "New York Post",
-        "publishedAt": "2026-12-10T10:00:13Z",
-        "durationSeconds": 61,
+        "id": "K_CQl7Ppgio",
+        "title": "Jake Lang Among 6 Detained After Pickup Fleeing Milwaukee Protest Strikes Officer #Shorts",
+        "channel": "Tads Tech.",
+        "publishedAt": "2026-12-13T01:17:20Z",
+        "durationSeconds": 84,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "o3bngUXmri0",
-        "title": "Ben-Gvir Joins Netanyahu Protest, Gets Soaked By Tel Aviv Police #shorts | Times Now World",
-        "channel": "Times Now World",
-        "publishedAt": "2026-12-13T08:45:11Z",
-        "durationSeconds": 19,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "cuWBeiA3y-Q",
-        "title": "Tel Aviv Protest Turns Violent; Netanyahu Vows ‘Just Begun’ #Shorts",
-        "channel": "Daily News US",
-        "publishedAt": "2026-12-15T13:00:30Z",
-        "durationSeconds": 89,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "FVkZygQ59eg",
-        "title": "Milwaukee Counter-Rally Turns Chaotic as Truck Hits Officer #shorts",
-        "channel": "The COC News",
-        "publishedAt": "2026-12-14T10:42:35Z",
-        "durationSeconds": 173,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "lAwX3lKVTPE",
-        "title": "Akali Dal-BJP Rally के खिलाफ किसानों का प्रदर्शन! Moga में PM की रैली का विरोध! #shorts",
-        "channel": "Satya Hindi सत्य हिन्दी",
-        "publishedAt": "2026-12-08T10:30:24Z",
+        "id": "wpk-jM0pD4U",
+        "title": "Activist disrupts defence contractors forum over ‘US war machine’ | AJ #shorts",
+        "channel": "Al Jazeera English",
+        "publishedAt": "2026-12-09T15:21:25Z",
         "durationSeconds": 57,
         "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "vy73u6nzZc8",
+        "title": "FIVE ACTIVISTS DETAINED! - Berlin protesters demand freedom",
+        "channel": "ARB24News",
+        "publishedAt": "2026-12-06T16:30:19Z",
+        "durationSeconds": 21,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "kJYSTa8gIl0",
+        "title": "Jake Lang Strikes Police Officer During Getaway From Milwaukee Islamic Center #shorts",
+        "channel": "New York Post",
+        "publishedAt": "2026-12-14T04:00:23Z",
+        "durationSeconds": 36,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "PgaZNk6SP_A",
+        "title": "Youth Strike on November 20: Activists Protest in Bern and Other Cities",
+        "channel": "Die Schweiz Heute • Swiss News Today",
+        "publishedAt": "2026-12-16T18:55:53Z",
+        "durationSeconds": 27,
+        "shortsHint": false,
         "verticalVerified": false
       }
     ],
     "climate": [
       {
-        "id": "6eDDPLVZ3VU",
-        "title": "Climate Crisis: Earth's Final Warning? 🌍🔥 | WORLD FOCUS #Shorts #worldfocus #국제뉴스 #글로벌이슈",
-        "channel": "WORLD FOCUS",
-        "publishedAt": "2026-11-12T23:45:11Z",
-        "durationSeconds": 43,
+        "id": "NVU2z2TX120",
+        "title": "FLORIDA HIT BY TORNADO AND FLOODS — Record Heat Follows the Storms #shorts",
+        "channel": "Tornado Hub",
+        "publishedAt": "2026-12-15T19:00:16Z",
+        "durationSeconds": 49,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "sVww0LjupV8",
-        "title": "The Downpour That Washed Out Roads in Nova Scotia #Shorts",
-        "channel": "Curious North Disasters",
-        "publishedAt": "2026-12-13T12:23:03Z",
-        "durationSeconds": 35,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "J1mUE19P5dE",
-        "title": "Pacific Northwest STORM: 3 Dangerous Threats Hit at Once! #shorts  #extremeweather #Storm #usweather",
-        "channel": "US Weather Brief",
-        "publishedAt": "2026-12-02T18:37:33Z",
-        "durationSeconds": 45,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "83hIXMiWWDo",
-        "title": "British Columbia Floods - 333 MM Rain #Shorts",
+        "id": "0YfECUmPBrg",
+        "title": "Cyclone Yani Nassau | 155 KM/H Gusts, Storm Warning #Shorts",
         "channel": "Atlantic Weather Daily",
-        "publishedAt": "2026-12-11T19:13:27Z",
-        "durationSeconds": 38,
+        "publishedAt": "2026-12-15T12:17:54Z",
+        "durationSeconds": 39,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "Zs8oliP581I",
-        "title": "England Firefighters Face 20 Percent More Floods #shorts",
-        "channel": "EcoReport | oztas | rs",
-        "publishedAt": "2026-12-07T13:10:31Z",
-        "durationSeconds": 17,
+        "id": "xu3ocgxYgqk",
+        "title": "The Storm That Flooded Montreal After It Lost Hurricane Status #Shorts",
+        "channel": "Curious North Disasters",
+        "publishedAt": "2026-12-13T12:25:17Z",
+        "durationSeconds": 39,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "6rOw1ox89ds",
+        "title": "What Hurricane Hunters Do After Hurricane Season #Shorts",
+        "channel": "How America Really Works",
+        "publishedAt": "2026-12-11T14:00:36Z",
+        "durationSeconds": 46,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "SoktyaC9f4A",
+        "title": "Hurricane Katrina: The Storm That Drowned New Orleans | UNTOLD EARTH",
+        "channel": "Untold Earth",
+        "publishedAt": "2026-12-12T19:00:14Z",
+        "durationSeconds": 21,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "migration": [
+      {
+        "id": "8hC1pKOAIsA",
+        "title": "Gaza Floods: Displaced Families Struggle as Heavy Rain Hits Tent Camps #shorts",
+        "channel": "TehTimes Global ",
+        "publishedAt": "2026-12-03T22:54:51Z",
+        "durationSeconds": 30,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
+      {
+        "id": "gw_loOgIglY",
+        "title": "220,000 Flooded Out of Their Tents in Gaza—While the World Scrolls Past. #shorts #Gaza #GazaWinter",
+        "channel": "Voice for Humanity 4478",
+        "publishedAt": "2026-12-08T16:58:58Z",
+        "durationSeconds": 100,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
       {
         "id": "Cek9CkpNBtA",
         "title": "117.8 Million Forcibly Displaced in 2025 | First Fall in a Decade #Shorts",
@@ -256,38 +274,20 @@
         "verticalVerified": false
       },
       {
-        "id": "KAn4Po2isEI",
-        "title": "NATO Airstrikes Intensify as Kosovo Refugees Demand Ground Troops #shorts",
-        "channel": "The Enli Hamzai Podcast",
-        "publishedAt": "2026-11-10T17:38:45Z",
-        "durationSeconds": 145,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "qyX1k05NNGs",
-        "title": "340,000 Fled Since Yemen's War Restarted ⚠️ #explained #shorts #yemen #displacement #refugees #aids",
-        "channel": "𝓢𝓪𝓵𝓿𝓲𝓪",
-        "publishedAt": "2026-12-14T18:13:34Z",
-        "durationSeconds": 60,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "XLiWlRuzgR4",
-        "title": "Why We Stopped Giving Ukrainian Refugees Food",
-        "channel": "Conor Clyne - New Europe Experience",
-        "publishedAt": "2026-11-05T00:06:19Z",
-        "durationSeconds": 123,
+        "id": "Y1ajjjkwKKY",
+        "title": "Winter rains dramatically worsen conditions for displaced Palestinians in Gaza | DW News",
+        "channel": "DW News",
+        "publishedAt": "2026-12-04T18:00:29Z",
+        "durationSeconds": 71,
         "shortsHint": false,
         "verticalVerified": false
       },
       {
-        "id": "bBjhsrCc4zo",
-        "title": "ICJ Rohingya Ruling & India Refugee Policy Analysis | UPSC GS2 #Shorts",
-        "channel": "Daily News Teller English",
-        "publishedAt": "2026-11-20T23:08:16Z",
-        "durationSeconds": 34,
+        "id": "S_hQbEFX3c0",
+        "title": "Netanyahu Rejects Responsibility for Gaza Refugee Camp Conditions #Shorts",
+        "channel": "Nowly News",
+        "publishedAt": "2026-11-11T16:23:08Z",
+        "durationSeconds": 25,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -342,6 +342,7 @@
   },
   "recentlyShown": {
     "war": [
+      "D9pzNQHbH8E",
       "cS21qgiEygY",
       "yeXJ3MzCL4A",
       "oO5A9O72hjg",
@@ -350,7 +351,6 @@
       "hYrhDpk6tm4",
       "p1plAnVsyWQ",
       "cwnHZjwmpug",
-      "D9pzNQHbH8E",
       "mudoerSv5eE",
       "jBm0mX5v9c0",
       "e_fDm69tB34",
@@ -396,6 +396,7 @@
       "SWBAAcfgfnQ"
     ],
     "protests": [
+      "SFC-o5Ij_gw",
       "ykpAQRtaEQ8",
       "0dSo2WYxoE0",
       "qgF_LO7AXbU",
@@ -419,10 +420,10 @@
       "qam_dPUy93o",
       "fJKq_CIevL4",
       "W2AoljvKT_8",
-      "mIvycGa_jWg",
-      "3EIbYQBnZVM"
+      "mIvycGa_jWg"
     ],
     "climate": [
+      "u04pz2PEKvI",
       "Hb69FztnClo",
       "sVww0LjupV8",
       "9QVX6chWHng",
@@ -446,10 +447,10 @@
       "QyxCVSlEIqA",
       "QkqT8GUhhhE",
       "5MtiopDo5ns",
-      "bMKuFggVTgY",
-      "zRznqSwmNAY"
+      "bMKuFggVTgY"
     ],
     "migration": [
+      "PoLr7agSIU0",
       "qWx9ITlX6dc",
       "qyX1k05NNGs",
       "NpxbW1cuNoc",
@@ -473,8 +474,7 @@
       "jrd_x5iOfzY",
       "YGndH8yRHo0",
       "RoTTu78ToLs",
-      "bBjhsrCc4zo",
-      "6wzQNLlgTDM"
+      "bBjhsrCc4zo"
     ],
     "wealth": [
       "3PV1BY_0B5U",
@@ -505,11 +505,11 @@
     ]
   },
   "lastChangedAt": {
-    "war": "2026-12-16T18:05:25.906429+00:00",
+    "war": "2026-12-17T14:27:46.447529+00:00",
     "animals": "2026-12-16T18:05:25.906429+00:00",
-    "protests": "2026-12-16T18:05:25.906429+00:00",
-    "climate": "2026-12-16T02:59:28.746245+00:00",
-    "migration": "2026-12-16T18:05:25.906429+00:00",
+    "protests": "2026-12-17T14:27:46.447529+00:00",
+    "climate": "2026-12-17T14:27:46.447529+00:00",
+    "migration": "2026-12-17T14:27:46.447529+00:00",
     "wealth": "2026-12-16T18:05:25.906429+00:00"
   },
   "blockedIds": {},
