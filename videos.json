@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T15:26:51.220225+00:00",
+  "updatedAt": "2027-01-01T15:53:44.202540+00:00",
   "videos": {
     "war": {
-      "id": "umF5snsyiSQ",
-      "title": "Pope Leo Prays for Children in Ukraine Gaza Sudan #shorts",
-      "channel": "Veruna Global",
-      "publishedAt": "2026-12-26T04:53:36Z",
-      "durationSeconds": 24,
+      "id": "p1plAnVsyWQ",
+      "title": "380,000 Forced From Their Homes — Both Sides of the Yemen War #shorts",
+      "channel": "The Yemen Brief",
+      "publishedAt": "2026-12-09T10:30:24Z",
+      "durationSeconds": 43,
       "shortsHint": true,
       "verticalVerified": false
     },
@@ -20,29 +20,29 @@
       "verticalVerified": false
     },
     "protests": {
-      "id": "_mjUPGROcGw",
-      "title": "Israel protests: 100 arrested in Tel Aviv riots #Shorts",
-      "channel": "World Desk Daily",
-      "publishedAt": "2026-12-29T03:31:30Z",
-      "durationSeconds": 32,
+      "id": "rSqNdrpMq5U",
+      "title": "Same Activists, New Flag: The Network Behind the Cuba Protests #Shorts",
+      "channel": "USA NOW",
+      "publishedAt": "2026-12-30T16:41:32Z",
+      "durationSeconds": 44,
       "shortsHint": true,
       "verticalVerified": false
     },
     "climate": {
-      "id": "cfDro20aNQg",
-      "title": "Temperature Rising: Humanity’s Crisis #Shorts",
-      "channel": "KZY Encyclopedia & Legacy",
-      "publishedAt": "2026-12-22T13:00:42Z",
-      "durationSeconds": 90,
+      "id": "_P3nqKXi7v4",
+      "title": "California’s New Year Storm: Why Flood Risk Is Rising #Shorts",
+      "channel": "AMERICA NOW",
+      "publishedAt": "2027-01-01T14:51:05Z",
+      "durationSeconds": 39,
       "shortsHint": true,
       "verticalVerified": false
     },
     "migration": {
-      "id": "7AUM6vLQKQ8",
-      "title": "Ethiopian Refugees Told to Leave Shelters in Kenya — Where Will They Go? #Shorts",
-      "channel": "Clear View Africa",
-      "publishedAt": "2026-12-27T22:13:56Z",
-      "durationSeconds": 57,
+      "id": "ZRwPZf7EzSU",
+      "title": "Sudan Crisis: Displaced Families Battle Hunger & Cold Weather In Darfur's Tawila Camp #shorts",
+      "channel": "MIRROR NOW",
+      "publishedAt": "2026-12-28T11:11:28Z",
+      "durationSeconds": 30,
       "shortsHint": true,
       "verticalVerified": false
     },
@@ -58,6 +58,15 @@
   },
   "alternatives": {
     "war": [
+      {
+        "id": "umF5snsyiSQ",
+        "title": "Pope Leo Prays for Children in Ukraine Gaza Sudan #shorts",
+        "channel": "Veruna Global",
+        "publishedAt": "2026-12-26T04:53:36Z",
+        "durationSeconds": 24,
+        "shortsHint": true,
+        "verticalVerified": false
+      },
       {
         "id": "WM5L0QKJ_t0",
         "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas #Shorts",
@@ -91,15 +100,6 @@
         "channel": "The Raw Feed",
         "publishedAt": "2026-12-25T23:00:38Z",
         "durationSeconds": 107,
-        "shortsHint": true,
-        "verticalVerified": false
-      },
-      {
-        "id": "U5FExsWVSnI",
-        "title": "Pope Leo XIV Christmas Message: Children of Ukraine, Gaza and Sudan Suffering #Shorts",
-        "channel": "Mon Savoir",
-        "publishedAt": "2026-12-25T15:28:36Z",
-        "durationSeconds": 73,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -153,141 +153,141 @@
     ],
     "protests": [
       {
-        "id": "ayE0qetLQ3c",
-        "title": "Netanyahu rally riot: 100 arrested in Tel Aviv | Orbit Daily #Shorts",
-        "channel": "Orbit Daily",
-        "publishedAt": "2026-12-28T01:19:35Z",
-        "durationSeconds": 47,
+        "id": "f4XCwRDQotk",
+        "title": "Activists Protesting U.S. Strikes On Cuba Wouldn't Last A Week In Havana",
+        "channel": "The Outlaw Apostle Podcast",
+        "publishedAt": "2026-12-31T00:16:03Z",
+        "durationSeconds": 19,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "I0sU8aDNoT0",
-        "title": "Jerusalem Braces for a Rally Amid Rising Tensions #shorts",
-        "channel": "The Culture War",
-        "publishedAt": "2026-12-30T18:13:33Z",
-        "durationSeconds": 34,
+        "id": "J7ZNudDcIKs",
+        "title": "CPI(M) Protest in Jammu Against US Strike on Cuba | Tarigami #Shorts",
+        "channel": "Younus Rashid",
+        "publishedAt": "2026-12-29T13:03:20Z",
+        "durationSeconds": 58,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "eG6yv7Lzzl0",
-        "title": "Protesters rally outside Israeli Embassy in Kathmandu | #AJ shorts",
-        "channel": "Al Jazeera English",
-        "publishedAt": "2026-12-18T18:43:18Z",
-        "durationSeconds": 53,
+        "id": "KFjpymCzR8o",
+        "title": "Protesters rally outside White House against US strikes on Cuba | #shorts",
+        "channel": "The Federal",
+        "publishedAt": "2026-12-29T11:28:13Z",
+        "durationSeconds": 79,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "yRN8o53AG1w",
-        "title": "Netanyahu rally ends in fires and police clashes #Shorts",
-        "channel": "Libertario Iberoamericano EN",
-        "publishedAt": "2026-12-27T15:43:40Z",
-        "durationSeconds": 41,
+        "id": "LcD929dDRKw",
+        "title": "#protest #vacancy #strike #shorts #shortvideo #short #viral #viralshorts #youtubeshorts #ytshorts",
+        "channel": "@blossomstudio",
+        "publishedAt": "2026-12-30T15:06:27Z",
+        "durationSeconds": 57,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "pg_9-9Ep-hI",
-        "title": "Why Protesters Clashed With Police in Tel Aviv",
-        "channel": "Statecraft Signal Brief",
-        "publishedAt": "2026-12-28T21:00:34Z",
-        "durationSeconds": 65,
+        "id": "6IiZY3WNkEo",
+        "title": "#protest #strike #trending #shorts #trendingshorts #shortvideo #viral #viralvideo #youtubeshorts #yt",
+        "channel": "@blossomstudio",
+        "publishedAt": "2026-12-29T10:03:36Z",
+        "durationSeconds": 17,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "climate": [
       {
-        "id": "Hb69FztnClo",
-        "title": "Just How Bad Is the Climate Crisis? #Shorts",
-        "channel": "Alex Roach",
-        "publishedAt": "2026-12-10T10:39:14Z",
-        "durationSeconds": 13,
+        "id": "NMz_olr7vHA",
+        "title": "Rain Barely Starting, Trees Already Down on the 101 in Montecito | SoCal Storm Update #Shorts #Storm",
+        "channel": "TheSnapmaster",
+        "publishedAt": "2026-12-30T19:48:56Z",
+        "durationSeconds": 52,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "Y-b4pSQPVPo",
-        "title": "California Storms Bring Up To 12 Feet Of Snow And Flooding #shorts",
-        "channel": "News Happening Now",
-        "publishedAt": "2026-12-30T00:21:53Z",
-        "durationSeconds": 44,
+        "id": "oH4IlvBgsnU",
+        "title": "Massive Storm Slams California With Floods & Sierra Snow #BreakingNews #Shorts",
+        "channel": "News 24-7",
+        "publishedAt": "2026-12-30T13:42:44Z",
+        "durationSeconds": 11,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "NA4DU3OSauA",
-        "title": "Report links climate change to 19 of 24 extreme weather events",
-        "channel": "Dailypuls",
-        "publishedAt": "2026-12-29T11:54:30Z",
-        "durationSeconds": 26,
+        "id": "exy5z7C-gFc",
+        "title": "Storm Imogen Sent 63-Foot Waves Toward Cornwall! Would You Stay? #shorts #fyp #storm",
+        "channel": "TAO",
+        "publishedAt": "2026-12-31T05:16:42Z",
+        "durationSeconds": 23,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "QA29lP0t3Ow",
-        "title": "2026 Mein 92% Din Extreme Weather! Bharat ka Badalta Mausam | Climate India 2026 🌍⚡",
-        "channel": "Rig Geologist",
-        "publishedAt": "2026-12-29T05:30:06Z",
-        "durationSeconds": 16,
+        "id": "kKk1YjrMYq0",
+        "title": "Tornado Hits Los Angeles! Severe Storm Causes Chaos #USA #Weather #Shorts #usa #news #storm",
+        "channel": "Global Insights Pulse",
+        "publishedAt": "2027-01-01T12:50:32Z",
+        "durationSeconds": 32,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "K4uMBx98dKM",
-        "title": "New Jersey Flooding RIGHT NOW: State of Emergency, Passaic Major Flood #shorts",
-        "channel": "ShockFrontEarth",
-        "publishedAt": "2026-12-28T20:42:03Z",
-        "durationSeconds": 51,
+        "id": "apzwUuOGfFw",
+        "title": "California's New Year's Storm 🇺🇸#California #BreakingNews  #ExtremeWeather #WorldNews #Shorts",
+        "channel": "WHAT!?",
+        "publishedAt": "2027-01-01T14:19:12Z",
+        "durationSeconds": 40,
         "shortsHint": true,
         "verticalVerified": false
       }
     ],
     "migration": [
       {
-        "id": "vx5LIjL2uDU",
-        "title": "“Jesus was a refugee” | George Clooney, Vatican Christmas Concert #shorts",
-        "channel": "Stichting IPN",
-        "publishedAt": "2026-12-28T18:45:05Z",
-        "durationSeconds": 66,
-        "shortsHint": true,
+        "id": "lFfKmgzHg-M",
+        "title": "Refugee explained: why the label sticks without crossing a border",
+        "channel": "itisPolitical",
+        "publishedAt": "2027-01-01T03:05:42Z",
+        "durationSeconds": 31,
+        "shortsHint": false,
         "verticalVerified": false
       },
       {
-        "id": "1KWLNSbHNiw",
-        "title": "How This 61 km² Country Saved 100,000 Refugees #shorts",
-        "channel": "Inside the Line",
-        "publishedAt": "2026-12-28T21:00:35Z",
-        "durationSeconds": 40,
-        "shortsHint": true,
+        "id": "5byeC3RH9oM",
+        "title": "Displaced Palestinians brave heavy rain to secure food in Gaza",
+        "channel": "Roya News English",
+        "publishedAt": "2026-12-30T09:14:10Z",
+        "durationSeconds": 39,
+        "shortsHint": false,
         "verticalVerified": false
       },
       {
-        "id": "MUYDAJle8Mo",
-        "title": "Why Thousands of Somali Refugees Could Face Deportation #Shorts",
-        "channel": "FlashVideoMEDIA",
-        "publishedAt": "2026-12-19T23:08:56Z",
+        "id": "gKL2ga5Nxzw",
+        "title": "Displaced Palestinians Battle Severe Winter Storm in Gaza! #gaza #palestine #shorts",
+        "channel": "Express 24-7",
+        "publishedAt": "2026-12-03T15:33:51Z",
         "durationSeconds": 53,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "z2NVNhX5D2Q",
-        "title": "🚨 4,400 Somali Refugees Face Deportation | USA News #Shorts",
-        "channel": "The US Insider",
-        "publishedAt": "2026-12-19T17:34:50Z",
-        "durationSeconds": 52,
+        "id": "Zc56EIqgscc",
+        "title": "They Promised Peace. Then They Bombed Her Tent. #shorts #Gaza #Ceasefire #HumanRights",
+        "channel": "Voice for Humanity",
+        "publishedAt": "2026-12-09T16:58:01Z",
+        "durationSeconds": 84,
         "shortsHint": true,
         "verticalVerified": false
       },
       {
-        "id": "kfRwKfw1wtQ",
-        "title": "Somali refugees: judge pauses 4,400 deportations #Shorts",
-        "channel": "World Desk Daily",
-        "publishedAt": "2026-12-24T02:21:30Z",
-        "durationSeconds": 30,
+        "id": "gw_loOgIglY",
+        "title": "220,000 Flooded Out of Their Tents in Gaza—While the World Scrolls Past. #shorts #Gaza #GazaWinter",
+        "channel": "Voice for Humanity",
+        "publishedAt": "2026-12-08T16:58:58Z",
+        "durationSeconds": 100,
         "shortsHint": true,
         "verticalVerified": false
       }
@@ -342,9 +342,9 @@
   },
   "recentlyShown": {
     "war": [
+      "p1plAnVsyWQ",
       "umF5snsyiSQ",
       "llQqsZW765Y",
-      "p1plAnVsyWQ",
       "CEsverfng1I",
       "7XKOC3ym12k",
       "xWGUrdgb8S8",
@@ -396,6 +396,7 @@
       "QjlEMpKAHUQ"
     ],
     "protests": [
+      "rSqNdrpMq5U",
       "_mjUPGROcGw",
       "iQCPcw7Ov0U",
       "81B9Z4EG-MQ",
@@ -419,10 +420,10 @@
       "IguVXF7XKUg",
       "2XSLqHD2iJA",
       "h8gNN0NZWV8",
-      "BpBW5zRXlvA",
-      "FgUACp4LXmI"
+      "BpBW5zRXlvA"
     ],
     "climate": [
+      "_P3nqKXi7v4",
       "cfDro20aNQg",
       "Y-b4pSQPVPo",
       "Vf8-U8qw5o8",
@@ -446,10 +447,10 @@
       "T1WN4qElsXM",
       "A5Lb8wLcU8s",
       "9mRyd0FWDa8",
-      "nDFNEQIYFUQ",
-      "LQ4ktXeQVqQ"
+      "nDFNEQIYFUQ"
     ],
     "migration": [
+      "ZRwPZf7EzSU",
       "7AUM6vLQKQ8",
       "0mwYuQPO48o",
       "8hC1pKOAIsA",
@@ -473,8 +474,7 @@
       "6TTqgiaesm4",
       "TM3OtXLR24g",
       "0-GvjemqZpA",
-      "-GrBrU7NASM",
-      "C_8UWLP-eHo"
+      "-GrBrU7NASM"
     ],
     "wealth": [
       "xKhcuR-rmB0",
@@ -505,11 +505,11 @@
     ]
   },
   "lastChangedAt": {
-    "war": "2026-12-31T15:26:51.220225+00:00",
+    "war": "2027-01-01T15:53:44.202540+00:00",
     "animals": "2026-12-31T15:26:51.220225+00:00",
-    "protests": "2026-12-31T15:26:51.220225+00:00",
-    "climate": "2026-12-31T15:26:51.220225+00:00",
-    "migration": "2026-12-31T15:26:51.220225+00:00",
+    "protests": "2027-01-01T15:53:44.202540+00:00",
+    "climate": "2027-01-01T15:53:44.202540+00:00",
+    "migration": "2027-01-01T15:53:44.202540+00:00",
     "wealth": "2026-12-31T15:26:51.220225+00:00"
   },
   "blockedIds": {},
